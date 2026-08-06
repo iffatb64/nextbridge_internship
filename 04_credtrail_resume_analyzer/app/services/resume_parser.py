@@ -1,5 +1,6 @@
 """Meaning-based, source-grounded resume parsing."""
 
+import asyncio
 import json
 
 import httpx
@@ -55,6 +56,19 @@ Field rules:
 
 
 
+def _prepare_resume_text(resume_text: str, max_chars: int = 12000) -> str:
+    """Trim oversized resume text before sending it to the model."""
+
+    normalized = resume_text.strip()
+    if len(normalized) <= max_chars:
+        return normalized
+
+    midpoint = max_chars // 2
+    head = normalized[:midpoint]
+    tail = normalized[-midpoint:]
+    return (
+        f"{head}\n\n[truncated: original resume was too long for the model]\n\n{tail}"
+    )
 
 
 async def _request_structured(
@@ -71,19 +85,37 @@ async def _request_structured(
         "messages": messages,
         "options": {
             "temperature": 0,
-            "num_ctx": 16384,
-            "num_predict": 2500,
+            "num_ctx": 8192,
+            "num_predict": 1500,
         },
         "keep_alive": "10m",
     }
 
-    timeout = httpx.Timeout(connect=20.0, read=300.0, write=60.0, pool=20.0)
-    async with httpx.AsyncClient(timeout=timeout) as client:
-        response = await client.post(
-            f"{settings.ollama_base_url}/api/chat",
-            json=payload,
-        )
-        response.raise_for_status()
+    timeout = httpx.Timeout(connect=20.0, read=600.0, write=60.0, pool=20.0)
+    last_error: Exception | None = None
+
+    for attempt in range(3):
+        try:
+            async with httpx.AsyncClient(timeout=timeout) as client:
+                response = await client.post(
+                    f"{settings.ollama_base_url}/api/chat",
+                    json=payload,
+                )
+                response.raise_for_status()
+            break
+        except (httpx.TimeoutException, httpx.TransportError) as exc:
+            last_error = exc
+            if attempt == 2:
+                raise
+            await asyncio.sleep(2 ** attempt)
+        except httpx.RequestError as exc:
+            last_error = exc
+            if attempt == 2:
+                raise
+            await asyncio.sleep(2 ** attempt)
+    else:
+        if last_error is not None:
+            raise last_error
 
     data = response.json()
     content = data.get("message", {}).get("content", "").strip()
@@ -107,6 +139,7 @@ async def parse_resume_with_ollama(
     """Extract a structured resume in one LLM request."""
 
     try:
+        prepared_resume_text = _prepare_resume_text(resume_text)
         parsed = await _request_structured(
             ParsedResume,
             [
@@ -120,7 +153,7 @@ async def parse_resume_with_ollama(
                         "Extract all structured information "
                         "from this resume.\n\n"
                         "SOURCE RESUME:\n"
-                        f"{resume_text}"
+                        f"{prepared_resume_text}"
                     ),
                 },
             ],
