@@ -6,6 +6,7 @@ from pydantic import ValidationError
 
 from app.config import get_settings
 from app.models.job import ClassifiedJobDescription, ParsedJobDescription
+from app.services.ollama_service import build_chat_payload
 
 
 SYSTEM_PROMPT = """
@@ -93,22 +94,30 @@ async def parse_job_description_with_ollama(
     job_description: str,
 ) -> ParsedJobDescription:
     settings = get_settings()
-    payload = {
-        "model": settings.ollama_llm_model,
-        "stream": False,
-        "format": ClassifiedJobDescription.model_json_schema(),
-        "messages": [
-            {"role": "system", "content": SYSTEM_PROMPT},
+    payload = build_chat_payload(
+        model=settings.ollama_llm_model,
+        schema=ClassifiedJobDescription.model_json_schema(),
+        messages=[
+            {
+                "role": "system",
+                "content": SYSTEM_PROMPT,
+            },
             {
                 "role": "user",
                 "content": f"JOB DESCRIPTION:\n{job_description}",
             },
         ],
-        "options": {"temperature": 0},
-    }
+        options={"temperature": 0},
+    )
 
     try:
-        async with httpx.AsyncClient(timeout=240.0) as client:
+        timeout = httpx.Timeout(
+            connect=20.0,
+            read=600.0,
+            write=60.0,
+            pool=20.0,
+        )
+        async with httpx.AsyncClient(timeout=timeout) as client:
             response = await client.post(
                 f"{settings.ollama_base_url}/api/chat",
                 json=payload,
@@ -120,9 +129,14 @@ async def parse_job_description_with_ollama(
         return _to_parsed_job(classified)
 
     except httpx.HTTPError as exc:
+        print("JD OLLAMA ERROR:", type(exc).__name__, str(exc))
+
         raise HTTPException(
             status_code=503,
-            detail="Ollama could not analyze the job description.",
+            detail=(
+                f"Ollama JD error: "
+                f"{type(exc).__name__}: {exc}"
+            ),
         ) from exc
     except (KeyError, ValidationError, ValueError) as exc:
         raise HTTPException(

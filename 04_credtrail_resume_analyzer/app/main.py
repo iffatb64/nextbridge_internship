@@ -7,6 +7,8 @@ from app.api.matching import router as matching_router
 from app.api.resumes import router as resumes_router
 from app.config import get_settings
 from app.services.ollama_service import check_ollama_connection
+# for frontend
+from fastapi.middleware.cors import CORSMiddleware
 
 settings = get_settings()
 
@@ -14,6 +16,18 @@ app = FastAPI(
     title=settings.app_name,
     description="Evidence-based resume auditing, job matching and AI-assisted improvement.",
     version="0.1.0",
+)
+# for frontend
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=[
+        "http://localhost:5173",
+        "http://127.0.0.1:5173",
+    ],
+    allow_credentials=False,
+    allow_methods=["*"],
+    allow_headers=["*"],
 )
 
 

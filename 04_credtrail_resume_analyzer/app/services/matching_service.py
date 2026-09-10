@@ -1,5 +1,7 @@
 """Semantic resume-to-job matching with reused batch embeddings."""
 
+import re
+
 from app.models.job import JobRequirement, ParsedJobDescription
 from app.models.matching import ResumeJobMatchResponse, SemanticMatchItem
 from app.models.resume import ParsedResume
@@ -8,12 +10,23 @@ from app.services.embedding_service import cosine_similarity, generate_embedding
 
 # Provisional thresholds: calibrate with a labelled evaluation set before
 # presenting the result as a validated ATS score.
-FULL_MATCH_THRESHOLD = 0.55
-PARTIAL_MATCH_THRESHOLD = 0.35
+FULL_MATCH_THRESHOLD = 0.62
+PARTIAL_MATCH_THRESHOLD = 0.48
 
 
 def _unique_nonempty(values) -> list[str]:
     return list(dict.fromkeys(value.strip() for value in values if value.strip()))
+
+
+def _split_summary(summary: str) -> list[str]:
+    """Split a summary so generic wording cannot dominate every comparison."""
+
+    clauses = re.split(r"[.;]|\band\b|,", summary)
+    return [
+        clause.strip()
+        for clause in clauses
+        if len(clause.strip().split()) > 2
+    ]
 
 
 def build_resume_statements(resume: ParsedResume) -> list[str]:
@@ -21,50 +34,57 @@ def build_resume_statements(resume: ParsedResume) -> list[str]:
 
     statements = [*resume.technical_skills, *resume.soft_skills]
     if resume.professional_summary:
-        statements.append(resume.professional_summary)
+        statements.extend(_split_summary(resume.professional_summary))
 
     for item in resume.experience:
-        context = " | ".join(
+        context = " at ".join(
+            value for value in (item.job_title, item.company) if value
+        )
+        if context:
+            statements.append(context)
+        statements.extend(item.responsibilities)
+
+    for item in resume.education:
+        date_range = " - ".join(
             value
             for value in (
-                item.job_title,
-                item.company,
-                item.location,
                 item.start_date,
                 item.end_date,
             )
             if value
         )
-        if context:
-            statements.append(context)
-        statements.extend(item.responsibilities)
-        statements.extend(item.achievements)
 
-    for item in resume.education:
         text = " | ".join(
             value
             for value in (
                 item.degree,
                 item.institution,
                 item.location,
-                item.start_date,
-                item.end_date,
+                date_range,
             )
             if value
         )
+
         if text:
             statements.append(text)
+
         statements.extend(item.details)
 
     for project in resume.projects:
         text = " | ".join(
-            value for value in (project.name, project.summary) if value
+            value
+            for value in (
+                project.name,
+                project.summary,
+            )
+            if value
         )
+
         if text:
             statements.append(text)
+
         statements.extend(project.details)
         statements.extend(project.technologies)
-
     statements.extend(resume.certifications)
     statements.extend(resume.languages)
     return _unique_nonempty(statements)

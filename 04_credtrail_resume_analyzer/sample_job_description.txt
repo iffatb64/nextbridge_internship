@@ -1,0 +1,64 @@
+# AI/ML Engineer
+
+We are looking for a motivated and skilled AI/ML Engineer to join our team. The successful candidate will be responsible for designing, developing, testing, and deploying machine learning and artificial intelligence solutions that solve real-world business problems.
+
+## Key Responsibilities
+
+* Design, develop, train, and evaluate machine learning and deep learning models.
+* Collect, clean, preprocess, and analyze structured and unstructured data.
+* Develop data pipelines for preparing datasets for machine learning applications.
+* Apply supervised, unsupervised, and deep learning techniques to solve business problems.
+* Build and integrate AI/ML models into production applications and APIs.
+* Work with Large Language Models (LLMs), embeddings, vector databases, and Retrieval-Augmented Generation (RAG) systems.
+* Develop and optimize NLP solutions for text classification, information extraction, semantic search, and document processing.
+* Implement model evaluation, monitoring, and performance optimization techniques.
+* Deploy machine learning models using cloud platforms, containers, or REST APIs.
+* Collaborate with software engineers, data scientists, and product teams to integrate AI capabilities into applications.
+* Research emerging AI/ML technologies and recommend appropriate tools and approaches.
+* Write clean, maintainable, well-documented, and testable code.
+* Troubleshoot model, data, and deployment-related issues.
+
+## Required Qualifications
+
+* Bachelors degree in Computer Science, Artificial Intelligence, Data Science, Software Engineering, or a related field.
+* 1–2 years of experience in machine learning, artificial intelligence, or a related field.
+* Strong programming skills in Python.
+* Good understanding of machine learning algorithms and concepts.
+* Experience with libraries such as Scikit-learn, NumPy, Pandas, and PyTorch or TensorFlow.
+* Knowledge of NLP, deep learning, and neural networks.
+* Experience working with REST APIs and backend frameworks such as FastAPI or Flask.
+* Understanding of SQL and database concepts.
+* Familiarity with Git and version control systems.
+* Strong problem-solving and analytical skills.
+
+## Preferred Qualifications
+
+* Experience working with LLMs and generative AI applications.
+* Experience with LangChain, LangGraph, or similar AI frameworks.
+* Experience with vector databases such as Chroma, FAISS, Pinecone, or Weaviate.
+* Knowledge of RAG architecture and semantic search.
+* Experience with OpenAI, Hugging Face, Ollama, or other AI model APIs.
+* Familiarity with Docker and cloud platforms such as AWS, Azure, or Google Cloud.
+* Experience with MLOps, model deployment, monitoring, and CI/CD pipelines.
+* Experience processing PDFs, DOCX files, and other unstructured documents.
+
+## Soft Skills
+
+* Strong communication and teamwork skills.
+* Ability to analyze complex problems and develop practical solutions.
+* Strong attention to detail.
+* Ability to work independently and manage multiple tasks.
+* Willingness to learn new AI and machine learning technologies.
+* Good documentation and technical writing skills.
+
+## Employment Type
+
+Full-time
+
+## Location
+
+Lahore, Pakistan
+
+## Experience Level
+
+Junior to Mid-Level

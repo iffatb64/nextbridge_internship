@@ -13,6 +13,7 @@ async def validate_resume_file(file: UploadFile) -> tuple[bytes, str]:
             detail="The uploaded file must have a filename.",
         )
 
+
     extension = Path(file.filename).suffix.lower()
 
     if extension not in ALLOWED_EXTENSIONS:

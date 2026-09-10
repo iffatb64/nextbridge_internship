@@ -11,6 +11,7 @@ from app.models.resume import (
 )
 from app.services import matching_service
 from app.services.job_parser import _to_parsed_job
+from app.services.ollama_service import build_chat_payload
 
 
 def test_semantic_comparison_uses_one_batch_and_selects_paraphrase(
@@ -113,3 +114,28 @@ def test_prompts_explicitly_require_semantic_understanding() -> None:
     assert "meaning and surrounding context" in resume_prompt.lower()
     assert "fixed template" in resume_prompt.lower()
     assert "do not rely on exact keywords" in job_prompt.lower()
+
+
+def test_build_chat_payload_preserves_multiline_job_description() -> None:
+    job_description = 'Senior Backend Engineer\n\nResponsibilities:\n- build APIs with "FastAPI"'
+
+    payload = build_chat_payload(
+        model="llama3",
+        messages=[
+            {
+                "role": "system",
+                "content": "You extract job requirements.",
+            },
+            {
+                "role": "user",
+                "content": f"JOB DESCRIPTION:\n{job_description}",
+            },
+        ],
+        schema={"type": "object"},
+    )
+
+    assert isinstance(payload, dict)
+    assert payload["stream"] is False
+    assert payload["messages"][1]["content"].count("\n") >= 2
+    assert '"FastAPI"' in payload["messages"][1]["content"]
+    assert payload["messages"][1]["content"].startswith("JOB DESCRIPTION:\n")
