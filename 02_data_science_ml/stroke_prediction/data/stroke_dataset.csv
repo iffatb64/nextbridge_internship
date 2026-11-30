@@ -1,0 +1,1200 @@
+gender,age,hypertension,heart_disease,ever_married,work_type,Residence_type,avg_glucose_level,bmi,smoking_status,stroke
+Female,80.0,1.0,0,Yes,,Urban,900.0,150.0,never smoked,1
+Female,55.0,1.0,0,Yes,children,Urban,,27.2233195378853,formerly smoked,1
+Female,63.0,1.0,0,Yes,Self-employed,Rural,0.0,150.0,,1
+Female,76.0,0.0,1,No,Govt_job,Rural,72.21546499267937,,,1
+Male,31.0,1.0,0,No,Govt_job,Urban,82.99304642226735,,smokes,1
+Male,77.0,1.0,0,No,children,Urban,,31.4,,1
+Male,32.0,0.0,0,Yes,Private,Urban,,,never smoked,0
+Male,54.0,0.0,0,No,children,Rural,900.0,150.0,,1
+Female,69.0,0.0,1,No,Private,Urban,102.0533754055303,25.22213805485733,never smoked,0
+Male,59.0,0.0,0,Yes,Self-employed,,,150.0,formerly smoked,1
+Male,45.0,1.0,1,Yes,,Rural,93.72,,never smoked,1
+Male,33.0,1.0,0,Yes,Govt_job,,,150.0,Unknown,0
+Male,79.0,0.0,1,Yes,Private,Urban,,,formerly smoked,1
+Male,40.0,1.0,1,Yes,Private,Urban,,,smokes,0
+Female,39.0,0.0,0,No,Self-employed,,,,,1
+Male,17.0,0.0,0,Yes,Private,Rural,900.0,55.7,Unknown,1
+,31.0,1.0,0,Yes,,Urban,127.3718286584835,,Unknown,1
+Female,59.0,0.0,0,Yes,Self-employed,Rural,,,,1
+Female,39.0,1.0,0,No,children,Urban,89.86,150.0,smokes,1
+,29.0,0.0,0,No,Self-employed,Rural,0.0,,Unknown,0
+Male,74.0,0.0,0,Yes,Private,Rural,,,never smoked,1
+Female,22.0,1.0,1,No,Self-employed,Urban,900.0,,Unknown,0
+,59.0,,0,Yes,Self-employed,,0.0,0.0,Unknown,1
+Female,19.0,0.0,1,Yes,Govt_job,Rural,0.0,,smokes,0
+Female,55.0,0.0,0,No,Self-employed,Urban,,18.8,never smoked,0
+Female,30.0,1.0,0,Yes,Private,Urban,61.54903625017949,0.0,Unknown,1
+,47.0,1.0,0,No,Private,Urban,210.95,,,1
+Male,66.0,1.0,1,Yes,Private,Rural,0.0,150.0,smokes,1
+Female,54.0,1.0,0,No,Self-employed,Urban,124.3456124423687,,never smoked,0
+Female,30.0,1.0,0,Yes,children,Urban,,,,0
+Male,57.0,0.0,0,Yes,Self-employed,,,,never smoked,0
+Male,66.0,1.0,0,No,children,Rural,74.9,32.09824673956119,smokes,0
+Female,13.0,1.0,0,Yes,Private,Rural,,,smokes,0
+Male,56.0,0.0,0,Yes,Self-employed,,,0.0,never smoked,0
+Female,51.0,1.0,0,No,Self-employed,,56.48,150.0,,0
+Male,40.0,1.0,0,Yes,children,Rural,71.0188323585752,,never smoked,1
+Female,27.0,1.0,1,Yes,Self-employed,Rural,,,Unknown,1
+Female,41.0,0.0,0,,Private,Urban,0.0,,Unknown,1
+Female,39.0,0.0,0,Yes,Govt_job,Rural,900.0,,never smoked,1
+Male,80.0,1.0,1,Yes,Self-employed,Urban,,28.3,,1
+Male,55.0,1.0,1,No,children,Urban,900.0,29.4,smokes,1
+Female,59.0,1.0,1,No,Private,Urban,,,Unknown,0
+Female,64.0,0.0,1,Yes,Private,,,,smokes,1
+,20.0,1.0,0,,Private,,,19.7,never smoked,0
+Female,5.0,0.0,1,No,Private,Rural,,,smokes,0
+Female,51.0,1.0,0,Yes,,Rural,167.3869337286161,,never smoked,1
+Female,40.0,0.0,0,No,Govt_job,Urban,,,never smoked,0
+Male,65.0,1.0,1,No,Private,Urban,0.0,29.5,never smoked,1
+Male,66.0,0.0,1,Yes,Self-employed,Urban,0.0,150.0,never smoked,1
+Male,67.0,0.0,1,No,Self-employed,Urban,,,smokes,0
+Female,4.0,1.0,1,Yes,Govt_job,,,,,1
+Male,45.0,1.0,1,Yes,Govt_job,Rural,99.97,,never smoked,0
+,78.0,1.0,1,No,,Rural,75.32,,smokes,1
+Male,0.24,1.0,0,Yes,Self-employed,Urban,121.3311850319533,14.83236238008719,never smoked,0
+Female,23.0,0.0,0,No,children,Urban,75.0849790837565,0.0,formerly smoked,1
+Female,54.0,0.0,1,No,,Urban,,49.71172030605225,smokes,1
+Female,3.0,1.0,1,,children,Rural,,,Unknown,1
+Female,20.0,0.0,0,,Govt_job,Urban,,35.81411053667826,,1
+Female,33.0,0.0,1,No,Private,,84.25746918689438,,never smoked,0
+Female,53.0,0.0,0,No,Self-employed,Rural,,,,1
+Female,82.0,1.0,0,Yes,Self-employed,Urban,900.0,,Unknown,1
+Male,39.0,0.0,1,No,,Rural,,26.3,,0
+Male,39.0,0.0,1,Yes,Private,Rural,101.52,,smokes,1
+Female,50.0,0.0,1,No,Private,Rural,,0.0,Unknown,0
+,54.0,0.0,0,No,Self-employed,Rural,,,formerly smoked,0
+Female,78.0,0.0,0,Yes,Govt_job,Rural,,,smokes,1
+Female,52.0,0.0,0,,Private,,78.4,,never smoked,1
+,25.0,0.0,0,No,Self-employed,Urban,,27.3,Unknown,1
+,73.0,0.0,1,No,Self-employed,Rural,,,never smoked,0
+Male,25.0,0.0,0,Yes,Govt_job,Urban,122.01,,never smoked,1
+Female,79.0,0.0,0,No,Private,Urban,114.77,,formerly smoked,0
+Male,54.0,1.0,0,Yes,,Rural,118.51,40.6,,1
+Female,5.0,0.0,1,,Self-employed,Urban,0.0,,Unknown,0
+,54.0,0.0,0,Yes,Private,,900.0,,never smoked,1
+,39.0,1.0,1,No,Self-employed,Rural,,,never smoked,0
+Male,78.0,1.0,1,Yes,,Rural,,0.0,formerly smoked,0
+Female,44.0,0.0,1,,,,,23.11132220770828,,0
+Female,70.0,0.0,0,Yes,Self-employed,Rural,900.0,,never smoked,1
+Female,79.0,0.0,1,,,Urban,,,,1
+Male,53.0,1.0,0,No,Self-employed,Urban,900.0,0.0,Unknown,0
+Female,64.0,1.0,1,Yes,children,Urban,178.29,,Unknown,1
+Male,82.0,0.0,1,No,Govt_job,Urban,,0.0,Unknown,0
+Male,33.0,0.0,1,No,Private,Rural,,,,0
+Female,57.0,1.0,0,,Private,Urban,,34.2,never smoked,0
+Male,66.0,1.0,1,No,Govt_job,Rural,900.0,21.72939135071777,,0
+Male,65.0,0.0,0,No,Govt_job,Rural,90.01543126767893,150.0,smokes,1
+Female,77.0,0.0,0,Yes,Private,Rural,900.0,,formerly smoked,1
+,33.0,1.0,0,Yes,Private,Urban,,,never smoked,0
+Male,22.0,0.0,1,Yes,Govt_job,Rural,84.59229798833762,,,1
+Male,21.0,1.0,0,Yes,children,Rural,,,never smoked,1
+,37.0,0.0,1,Yes,children,Rural,,,formerly smoked,1
+Male,44.0,0.0,1,Yes,Self-employed,Urban,,0.0,Unknown,1
+Female,71.0,0.0,0,No,Private,Urban,,,smokes,1
+Female,49.0,0.0,0,,Govt_job,Urban,,35.9,formerly smoked,0
+Female,19.0,0.0,0,Yes,Govt_job,Urban,90.42,21.4,formerly smoked,0
+Male,79.0,0.0,1,Yes,Self-employed,Urban,0.0,28.5,,0
+Female,8.0,0.0,0,Yes,Private,Urban,106.4,,smokes,0
+Male,66.0,1.0,1,No,Govt_job,Urban,,,Unknown,1
+Male,60.0,1.0,0,Yes,Self-employed,Urban,,20.2,never smoked,0
+Female,34.0,1.0,1,,Self-employed,Urban,89.47326939542188,,Unknown,0
+Male,59.0,1.0,0,No,Self-employed,Urban,,,formerly smoked,0
+Male,42.0,0.0,1,Yes,Private,Urban,,24.6736730362482,smokes,1
+Female,42.0,0.0,0,Yes,Private,Urban,,,Unknown,1
+Male,32.0,0.0,0,No,Govt_job,Urban,101.749176768615,,Unknown,0
+Female,5.0,0.0,1,,Private,Urban,0.0,,,1
+Male,79.0,1.0,1,Yes,,Urban,900.0,150.0,never smoked,1
+Male,61.0,1.0,1,Yes,Govt_job,Urban,,27.3,Unknown,1
+Female,22.0,1.0,1,Yes,children,Urban,,0.0,smokes,1
+Male,43.0,0.0,0,Yes,Self-employed,,57.13719935602589,28.4,formerly smoked,0
+Male,31.0,1.0,1,Yes,Private,Rural,222.21,150.0,Unknown,0
+Female,77.0,0.0,0,,children,Urban,227.1415533162934,,smokes,0
+Male,81.0,0.0,0,Yes,Private,Urban,250.878254233712,,,1
+Male,56.0,1.0,1,Yes,children,Rural,0.0,37.20315232399751,never smoked,0
+Male,76.0,0.0,1,,Self-employed,Urban,199.86,150.0,smokes,1
+Female,53.0,1.0,0,No,Govt_job,Rural,114.9968860843368,29.63173667958052,Unknown,0
+,63.0,0.0,1,No,,Rural,,0.0,,1
+Male,77.0,1.0,1,No,Private,Urban,,,never smoked,1
+Male,61.0,0.0,0,Yes,Private,Urban,99.16,,never smoked,1
+Female,28.0,0.0,1,Yes,Govt_job,Urban,79.67887388393653,,never smoked,0
+Male,82.0,1.0,0,No,Self-employed,Rural,,29.94577327384278,smokes,1
+Female,57.0,0.0,0,No,children,,,,smokes,0
+Male,58.0,0.0,1,No,Self-employed,Urban,,,smokes,0
+,40.0,0.0,1,Yes,Govt_job,,,35.3,never smoked,1
+Female,76.0,1.0,1,Yes,Govt_job,Urban,,0.0,smokes,0
+Male,35.0,1.0,1,Yes,Private,Urban,,33.67450032016414,,1
+Male,45.0,0.0,1,,,Rural,224.1,,formerly smoked,0
+Female,66.0,0.0,1,Yes,children,,0.0,29.89659076357188,never smoked,1
+Male,49.0,1.0,1,No,Self-employed,,0.0,,never smoked,1
+Female,54.0,1.0,1,Yes,Private,Rural,,,Unknown,1
+,47.0,0.0,1,Yes,Self-employed,Rural,142.02,0.0,formerly smoked,1
+Female,4.0,1.0,1,No,,Urban,,,smokes,1
+,71.0,0.0,0,Yes,Private,Urban,,26.67126357506245,Unknown,0
+Female,3.0,0.0,1,No,Private,Rural,,,smokes,0
+Female,78.0,1.0,1,No,Govt_job,Rural,,,formerly smoked,1
+Male,6.0,1.0,1,Yes,Self-employed,Rural,,,Unknown,0
+Female,62.0,1.0,1,No,Govt_job,Urban,0.0,150.0,never smoked,0
+Male,19.0,1.0,1,Yes,Private,Urban,0.0,,smokes,0
+,67.0,1.0,0,Yes,children,Rural,68.61,33.0350151740267,,1
+Male,56.0,1.0,1,No,Self-employed,,,0.0,smokes,0
+Female,5.0,0.0,1,No,Self-employed,Rural,,,smokes,0
+Female,25.0,0.0,0,No,Private,Urban,,36.2,Unknown,0
+Female,68.0,0.0,0,Yes,,Urban,0.0,20.70829073530777,Unknown,1
+Female,43.0,0.0,0,No,Self-employed,,,,Unknown,1
+Male,42.0,0.0,1,Yes,children,Urban,96.99,36.27559143716081,Unknown,1
+Female,61.0,0.0,0,Yes,Private,Urban,,,smokes,1
+,32.0,0.0,1,Yes,Self-employed,Rural,,150.0,formerly smoked,0
+,63.0,1.0,0,Yes,Self-employed,Urban,192.8888777406703,,smokes,1
+Female,29.0,0.0,0,Yes,Self-employed,Rural,,29.5077476795384,smokes,0
+,55.0,0.0,0,Yes,Self-employed,Urban,55.34,0.0,never smoked,1
+Female,82.0,0.0,1,,Self-employed,,,32.02289268971161,never smoked,0
+Male,53.0,0.0,1,No,Govt_job,Rural,62.74447520596232,,never smoked,0
+Female,61.0,0.0,1,,Private,,88.27,150.0,never smoked,1
+Female,20.0,1.0,1,Yes,Private,Urban,77.74118958493573,20.8,smokes,0
+,69.0,1.0,1,Yes,,Urban,,33.6,never smoked,1
+Male,56.0,0.0,0,Yes,,Urban,156.18,24.44227579680097,formerly smoked,1
+Male,5.0,0.0,0,Yes,Private,Rural,900.0,,Unknown,1
+Female,82.0,0.0,0,No,Self-employed,,60.29558633216632,19.18209874611733,Unknown,1
+Female,79.0,0.0,1,No,,Urban,74.48526015387672,,Unknown,0
+Male,53.0,0.0,1,No,Self-employed,Urban,,26.1,,0
+Male,66.0,1.0,0,No,Private,,63.81257893897381,,,1
+Male,35.0,0.0,1,No,Govt_job,Urban,,30.14581153305599,never smoked,1
+Male,36.0,1.0,1,Yes,children,Urban,,42.76997846102226,never smoked,1
+,13.0,1.0,0,No,Self-employed,Rural,114.84,,never smoked,0
+Female,69.0,0.0,1,No,,Urban,0.0,,,0
+Male,82.0,1.0,1,No,Private,Urban,,26.90118522916718,never smoked,1
+Male,18.0,0.0,0,No,Self-employed,Urban,,,Unknown,1
+Female,10.0,1.0,1,Yes,Self-employed,Rural,111.1937288567129,,smokes,1
+Male,59.0,1.0,1,No,children,Rural,,26.14283818759637,never smoked,1
+Female,71.0,0.0,1,Yes,children,Urban,108.1574713348526,28.34256085277057,smokes,1
+Male,80.0,1.0,1,Yes,Govt_job,,,,smokes,1
+Female,36.0,0.0,1,,Govt_job,Rural,82.47,,Unknown,0
+Female,59.0,0.0,1,Yes,Private,Urban,,38.0,smokes,0
+Male,41.0,0.0,0,Yes,Self-employed,,110.3555654868006,27.6,,1
+Female,64.0,1.0,1,Yes,Self-employed,Urban,,,never smoked,0
+Female,23.0,1.0,0,No,Govt_job,Urban,,30.9,formerly smoked,0
+Male,9.0,1.0,1,No,Self-employed,Urban,,,Unknown,0
+Female,72.0,1.0,1,,Self-employed,,213.4795474973903,,Unknown,1
+Female,10.0,1.0,1,Yes,children,Urban,59.5819723171621,150.0,never smoked,1
+Male,77.0,0.0,0,No,Govt_job,,120.2898561782758,,formerly smoked,1
+Male,13.0,0.0,1,Yes,Private,,,150.0,Unknown,0
+Female,51.0,0.0,0,Yes,Private,Rural,900.0,,Unknown,1
+Male,67.0,0.0,0,No,Self-employed,,,27.36983377498026,smokes,0
+Female,62.0,0.0,0,No,Govt_job,Rural,,,formerly smoked,1
+Male,63.0,1.0,0,Yes,Self-employed,Urban,0.0,25.9,smokes,0
+Male,59.0,1.0,1,,Self-employed,Rural,111.99,36.16142576476426,smokes,0
+Female,46.0,1.0,0,No,Private,Urban,84.13746793200805,,smokes,1
+Female,72.0,0.0,0,Yes,,Rural,210.78,32.3,Unknown,0
+Male,82.0,1.0,0,Yes,Self-employed,Urban,106.43,25.75027932442537,,1
+,80.0,0.0,1,Yes,children,Rural,900.0,,formerly smoked,0
+Male,81.0,1.0,0,,Self-employed,Urban,,,,1
+,78.0,1.0,1,Yes,,Rural,,24.6,formerly smoked,0
+,52.0,0.0,0,Yes,,Urban,,,smokes,0
+Female,18.0,1.0,0,Yes,Private,Urban,138.4264894838298,27.4,,0
+Female,59.0,0.0,1,No,Self-employed,Urban,99.06,,formerly smoked,1
+Male,21.0,1.0,0,No,Govt_job,,,22.31132610670573,never smoked,0
+Male,34.0,1.0,1,,Self-employed,Rural,,,smokes,0
+Female,71.0,0.0,0,Yes,children,,89.57391656636732,,never smoked,1
+Female,45.0,0.0,1,Yes,children,,,,never smoked,1
+Male,25.0,0.0,1,,Private,Urban,95.09020816237776,0.0,formerly smoked,0
+Female,28.0,1.0,0,No,Self-employed,Urban,,,Unknown,1
+Female,52.0,1.0,1,Yes,Private,Rural,,,smokes,0
+Male,8.0,1.0,0,No,children,Rural,900.0,,never smoked,0
+Male,59.0,0.0,0,Yes,Private,Rural,,150.0,never smoked,1
+Male,5.0,1.0,0,No,Self-employed,Rural,93.88,,,0
+,48.0,0.0,1,No,Private,Urban,,,Unknown,1
+Female,54.0,1.0,0,No,Self-employed,Rural,,25.09837196064183,formerly smoked,0
+Female,51.0,0.0,0,Yes,Govt_job,Rural,,35.36201769591354,never smoked,0
+Female,71.0,0.0,0,Yes,Private,Rural,,38.7,formerly smoked,1
+Male,68.0,0.0,0,Yes,Self-employed,,,0.0,smokes,1
+Male,27.0,1.0,1,No,,Urban,,43.01448505307654,formerly smoked,1
+Female,79.0,0.0,0,Yes,Private,Urban,,22.1,never smoked,1
+Female,53.0,1.0,1,No,Self-employed,Urban,64.4,31.0,Unknown,1
+,75.0,0.0,1,Yes,Self-employed,Urban,94.29,35.2,Unknown,1
+Female,53.0,1.0,1,Yes,,Rural,,,formerly smoked,1
+Male,78.0,1.0,1,Yes,Self-employed,Urban,900.0,44.39244080658403,Unknown,0
+Female,71.0,1.0,0,Yes,Self-employed,Rural,,,smokes,0
+Female,82.0,1.0,1,No,,Rural,103.68,,formerly smoked,1
+,5.0,0.0,1,No,Self-employed,Urban,,,formerly smoked,0
+Male,52.0,1.0,1,Yes,Govt_job,Urban,0.0,,smokes,1
+Female,53.0,0.0,0,Yes,,Rural,0.0,,Unknown,0
+,28.0,0.0,0,No,Private,Urban,900.0,,Unknown,0
+Female,28.0,0.0,0,Yes,Private,,,150.0,smokes,0
+Male,59.0,1.0,1,Yes,Private,,,43.28349089286709,Unknown,0
+Female,13.0,0.0,0,Yes,Self-employed,Urban,,,Unknown,0
+Female,78.0,1.0,0,Yes,Private,,113.01,25.86654836285753,smokes,0
+Female,80.0,1.0,1,No,Private,Rural,84.31,,never smoked,0
+Female,31.0,0.0,0,,children,Urban,103.7812074543111,27.0,formerly smoked,1
+Female,52.0,1.0,0,Yes,Govt_job,Urban,252.2394148739499,150.0,Unknown,0
+Female,55.0,1.0,0,Yes,Self-employed,Urban,113.6828154506938,39.35048874698608,smokes,0
+Female,57.0,0.0,0,Yes,children,Rural,,,Unknown,0
+Male,7.0,0.0,1,Yes,Private,Urban,,,never smoked,1
+,70.0,0.0,0,No,Govt_job,Urban,,23.21945386381973,never smoked,1
+,61.0,0.0,0,No,children,Urban,112.24,36.68191213597922,smokes,0
+Male,43.0,1.0,0,,Govt_job,Urban,211.296995796566,,,1
+Female,18.0,0.0,0,Yes,Govt_job,Urban,,,,1
+Female,54.0,0.0,0,Yes,Private,Urban,,,never smoked,1
+Female,20.0,0.0,1,,,,0.0,27.54357154922387,smokes,1
+Male,79.0,0.0,0,No,Private,Urban,,,Unknown,0
+,52.0,1.0,1,Yes,Private,Rural,,54.7,smokes,0
+Male,82.0,1.0,1,No,children,Rural,198.1902452972488,,Unknown,0
+Male,50.0,0.0,1,Yes,Self-employed,Rural,,,Unknown,0
+Female,0.88,0.0,0,No,Self-employed,Rural,900.0,,never smoked,0
+Female,33.0,0.0,1,Yes,Private,Urban,,,Unknown,0
+Male,68.0,1.0,0,Yes,Private,Rural,,,never smoked,1
+Female,41.0,1.0,1,No,Private,Rural,74.81,,never smoked,1
+Female,27.0,0.0,1,,Govt_job,Rural,0.0,28.69233474878366,never smoked,0
+Male,74.0,0.0,0,,,,,,Unknown,1
+Female,57.0,0.0,1,,Self-employed,,,150.0,formerly smoked,0
+Male,25.0,1.0,1,No,Govt_job,Urban,111.1979810865186,35.3,,1
+Female,23.0,0.0,1,No,children,,,51.0,Unknown,1
+Male,20.0,1.0,1,Yes,Govt_job,Urban,,,never smoked,1
+Female,9.0,1.0,1,Yes,,Urban,,15.9245965849769,never smoked,0
+Female,29.0,0.0,1,Yes,Self-employed,Urban,0.0,,,0
+,58.0,0.0,0,No,Self-employed,Urban,900.0,150.0,formerly smoked,0
+,45.0,0.0,1,No,Private,Urban,900.0,,smokes,0
+Male,24.0,1.0,0,Yes,Govt_job,Urban,,,smokes,1
+Female,30.0,1.0,1,Yes,Govt_job,Rural,,29.25490670926011,formerly smoked,1
+,42.0,1.0,0,,Self-employed,Urban,,150.0,smokes,1
+Female,36.0,1.0,1,,Self-employed,Urban,900.0,32.91597750409046,Unknown,1
+Female,63.0,1.0,0,Yes,Govt_job,Urban,0.0,33.43266848172355,smokes,1
+Male,80.0,0.0,1,Yes,Self-employed,Rural,,,smokes,1
+Male,6.0,1.0,1,No,Private,Rural,0.0,150.0,smokes,0
+Female,20.0,1.0,1,No,Private,,76.33749435794253,20.95674809549253,smokes,1
+Male,80.0,0.0,1,No,,Urban,0.0,21.72196765316017,formerly smoked,1
+,18.0,0.0,1,Yes,Private,Rural,80.05,23.68901848233812,never smoked,1
+Male,70.0,0.0,0,Yes,Private,Urban,,33.43263248726593,,0
+Male,47.0,0.0,0,Yes,Private,Urban,,,Unknown,1
+,80.0,1.0,0,Yes,,Urban,57.57,22.8,never smoked,0
+,78.0,1.0,1,No,,Urban,,30.5,Unknown,0
+Female,7.0,0.0,1,,Private,Urban,63.19492311406708,,Unknown,1
+Male,7.0,0.0,0,No,Private,Urban,,19.7,formerly smoked,0
+Female,75.0,1.0,1,Yes,Govt_job,,,28.55070496790068,never smoked,1
+Male,52.0,0.0,0,,Private,,96.9128496971714,29.98561994156044,Unknown,0
+,42.0,0.0,1,Yes,,Rural,55.22,,never smoked,0
+Female,42.0,1.0,0,Yes,Govt_job,Rural,79.62603612977179,,smokes,1
+Male,54.0,1.0,0,Yes,Govt_job,Urban,180.93,,,1
+Female,59.0,1.0,1,Yes,Govt_job,Rural,,0.0,Unknown,1
+Male,61.0,1.0,1,Yes,Self-employed,Urban,,,formerly smoked,1
+Male,9.0,0.0,0,No,Private,Urban,,0.0,never smoked,0
+Male,2.0,1.0,1,No,Govt_job,Rural,0.0,,smokes,0
+Male,53.0,0.0,0,Yes,Self-employed,Rural,65.24,,never smoked,0
+Female,62.0,0.0,1,Yes,Private,Rural,900.0,,never smoked,1
+,53.0,1.0,1,Yes,Private,,900.0,,smokes,1
+Male,33.0,1.0,0,No,Private,Urban,231.3242748895471,25.43253965315223,,1
+Male,27.0,1.0,1,No,Private,Urban,85.6,21.4,smokes,1
+Male,28.0,1.0,1,No,,Rural,900.0,,formerly smoked,1
+Male,37.0,0.0,1,,Private,Urban,134.39,22.7,never smoked,1
+Female,30.0,1.0,0,Yes,Self-employed,Rural,60.94431900075607,,never smoked,1
+Male,68.0,1.0,0,No,Private,Urban,,29.7,smokes,1
+Male,75.0,0.0,0,Yes,Self-employed,,62.54808900388628,,,0
+Male,35.0,1.0,1,Yes,Govt_job,,83.76,,smokes,1
+Female,16.0,1.0,1,Yes,Govt_job,Urban,155.43,,smokes,0
+Male,29.0,1.0,1,Yes,,Rural,,22.83995672319481,Unknown,0
+Male,26.0,0.0,1,,Self-employed,Rural,0.0,,,0
+Male,79.0,1.0,1,No,,Urban,,0.0,,1
+Male,65.0,0.0,1,No,Govt_job,Urban,196.36,,Unknown,0
+Female,15.0,0.0,1,No,,Urban,207.6394503047704,24.20518549365137,smokes,1
+Female,56.0,1.0,1,No,Govt_job,Urban,230.6132356048443,150.0,Unknown,0
+Female,76.0,0.0,0,No,Private,Rural,,,smokes,0
+Female,16.0,0.0,1,Yes,,Rural,110.63,,,1
+,39.0,0.0,0,No,Govt_job,Urban,,,Unknown,0
+Male,59.0,1.0,1,No,Govt_job,Urban,,,never smoked,0
+Male,49.0,1.0,0,,Govt_job,Urban,,43.8,never smoked,1
+,44.0,1.0,1,Yes,children,Rural,103.78,49.8,,0
+Female,65.0,0.0,1,No,Self-employed,Urban,104.21,150.0,smokes,1
+Male,75.0,1.0,1,No,children,Rural,,,Unknown,0
+Male,43.0,1.0,1,No,Govt_job,Rural,98.09,,smokes,0
+Male,80.0,1.0,0,No,Private,Urban,236.84,0.0,smokes,0
+Male,49.0,1.0,1,Yes,Private,Rural,99.97316417832091,,smokes,1
+Male,31.0,1.0,1,No,Self-employed,Urban,,,,1
+Male,25.0,0.0,0,Yes,Self-employed,,900.0,,smokes,0
+Male,53.0,0.0,0,Yes,Private,Urban,,35.4,smokes,1
+Female,52.0,0.0,1,No,children,Rural,,,Unknown,1
+Female,16.0,0.0,1,Yes,,Urban,110.7900764041703,19.5,,1
+Male,78.0,0.0,0,No,Private,Rural,,,never smoked,1
+Female,51.0,0.0,1,Yes,Self-employed,,,,smokes,1
+Female,43.0,1.0,0,Yes,children,Urban,,,smokes,1
+Male,17.0,1.0,0,Yes,Self-employed,Urban,169.0708643864098,,smokes,0
+Female,48.0,1.0,0,,Private,Rural,,,smokes,0
+Female,19.0,0.0,0,Yes,,Urban,,150.0,smokes,0
+Female,57.0,0.0,0,Yes,Private,Rural,,32.91604683777852,,1
+Male,42.0,0.0,0,Yes,Self-employed,Urban,900.0,,Unknown,1
+,59.0,1.0,0,Yes,Private,,0.0,42.9,never smoked,0
+Male,20.0,0.0,0,Yes,Self-employed,Urban,,27.9,smokes,0
+,51.0,1.0,1,,children,Rural,900.0,,never smoked,0
+Male,44.0,1.0,1,,Govt_job,Urban,,,smokes,0
+Female,11.0,0.0,0,Yes,children,Rural,900.0,,,1
+Female,59.0,0.0,1,No,Private,Rural,0.0,23.5,formerly smoked,0
+Male,24.0,1.0,0,Yes,Private,Rural,900.0,24.5,never smoked,0
+Female,24.0,0.0,1,No,,,98.70831524405935,,,0
+Male,0.64,0.0,0,,children,Urban,0.0,24.9,,1
+Male,49.0,0.0,0,,Private,Urban,64.99842870574021,29.9,,0
+Male,57.0,0.0,1,No,Self-employed,Rural,,,never smoked,0
+Female,68.0,0.0,0,,Govt_job,Urban,,,never smoked,1
+Male,23.0,1.0,0,,,Rural,,33.52640921776607,formerly smoked,1
+Male,76.0,1.0,0,No,Private,Urban,,,Unknown,0
+,43.0,1.0,1,Yes,children,,,21.2,smokes,1
+Female,31.0,1.0,0,No,Private,,,,,0
+Male,48.0,0.0,1,Yes,children,,,,Unknown,1
+Female,66.0,1.0,1,No,Private,Urban,0.0,150.0,,0
+Male,1.56,1.0,1,Yes,,Urban,,,formerly smoked,1
+Male,53.0,1.0,1,Yes,Private,Rural,125.9970309170287,,smokes,0
+Female,49.0,0.0,1,,Govt_job,Urban,,150.0,Unknown,1
+Male,80.0,0.0,0,Yes,Private,Urban,,24.2,never smoked,1
+Male,52.0,1.0,0,No,Private,Rural,69.68253831806096,0.0,formerly smoked,0
+Male,50.0,0.0,0,No,Self-employed,Rural,121.7908711418047,,never smoked,1
+Female,19.0,0.0,1,,children,Rural,,,never smoked,1
+Female,39.0,1.0,0,Yes,children,Urban,,29.00363790975221,never smoked,1
+Female,21.0,0.0,0,Yes,,,0.0,27.2,never smoked,1
+,20.0,0.0,0,Yes,Private,Urban,0.0,0.0,never smoked,1
+Male,78.0,0.0,0,No,Self-employed,Rural,,,never smoked,1
+Male,19.0,1.0,1,Yes,children,Urban,,0.0,formerly smoked,1
+Female,29.0,1.0,1,Yes,children,Rural,71.89,,smokes,1
+Female,29.0,1.0,0,Yes,Private,Rural,,34.89348329360615,never smoked,1
+,53.0,0.0,0,Yes,Private,Urban,212.764143039305,,never smoked,1
+Female,81.0,0.0,0,Yes,children,Urban,,29.60820426967356,Unknown,0
+Male,64.0,0.0,1,,Self-employed,Rural,,,smokes,1
+Male,79.0,0.0,0,Yes,Private,Rural,,150.0,Unknown,0
+Male,12.0,1.0,0,No,Self-employed,Urban,,17.14867590775368,smokes,1
+,1.08,0.0,0,Yes,Private,,,,smokes,1
+Male,71.0,0.0,1,,Govt_job,Urban,92.4613844213708,,Unknown,1
+Male,77.0,1.0,0,No,Private,Rural,102.01,29.5,never smoked,0
+Male,49.0,0.0,1,Yes,Self-employed,,,18.73816842912596,formerly smoked,1
+Male,36.0,0.0,1,Yes,Self-employed,,76.93,,smokes,1
+Female,74.0,0.0,0,Yes,Self-employed,Rural,63.18142857302512,150.0,Unknown,1
+,13.0,0.0,0,,,Rural,122.31,15.87646641399468,,1
+Male,23.0,1.0,1,Yes,Private,,,,smokes,0
+Female,14.0,1.0,1,Yes,Self-employed,Urban,,,,1
+,41.0,0.0,0,Yes,Private,Urban,98.39708271368026,,formerly smoked,1
+Male,70.0,0.0,1,Yes,Private,Rural,,,Unknown,1
+Female,76.0,0.0,0,Yes,Self-employed,,,,never smoked,0
+,34.0,1.0,1,Yes,Self-employed,,,,Unknown,1
+Female,51.0,1.0,0,,Self-employed,,,150.0,,1
+Male,54.0,1.0,1,Yes,Private,Urban,0.0,27.3,never smoked,0
+Male,17.0,0.0,1,No,Self-employed,Rural,,26.39576950665285,smokes,1
+Female,79.0,1.0,0,No,Govt_job,Urban,,25.9,Unknown,1
+Male,58.0,0.0,0,No,Govt_job,Rural,92.22208309409646,,smokes,0
+Male,29.0,1.0,1,Yes,Self-employed,,0.0,,,1
+Female,52.0,1.0,1,Yes,Private,Rural,115.9748406012691,150.0,,1
+Male,52.0,1.0,0,No,Private,Urban,0.0,30.83185820839827,smokes,1
+Male,48.0,1.0,1,Yes,Self-employed,Urban,134.59,29.8314120331838,never smoked,1
+Female,20.0,0.0,0,No,Govt_job,Rural,55.25,21.2540432272992,formerly smoked,1
+Female,55.0,0.0,1,No,Private,Rural,109.69,150.0,smokes,0
+Female,63.0,0.0,1,No,Govt_job,Urban,0.0,36.8,Unknown,1
+Male,18.0,0.0,1,No,Private,Rural,900.0,,Unknown,1
+Male,73.0,0.0,1,No,Govt_job,Rural,89.45,29.11530335219351,Unknown,0
+Female,35.0,0.0,1,No,,Urban,,31.46351474920474,formerly smoked,0
+Female,38.0,1.0,1,Yes,Private,Urban,,,Unknown,0
+Female,50.0,1.0,1,Yes,children,Urban,206.25,,,0
+Male,30.0,0.0,0,No,Private,Urban,,,Unknown,0
+Female,59.0,0.0,1,Yes,Self-employed,Rural,0.0,150.0,Unknown,0
+Female,25.0,1.0,0,Yes,Govt_job,Rural,63.64,31.3,Unknown,1
+Male,76.0,1.0,1,No,,Urban,,,,0
+Male,77.0,0.0,0,No,Private,Rural,,,never smoked,1
+Female,40.0,0.0,1,No,,Urban,118.6054556991273,,never smoked,0
+Female,14.0,1.0,1,Yes,Self-employed,Urban,,,Unknown,0
+,80.0,0.0,1,Yes,children,Rural,,31.23530145241174,never smoked,0
+Female,74.0,0.0,0,Yes,Private,Rural,70.09,,formerly smoked,1
+Male,31.0,1.0,0,No,,Rural,,,,1
+Male,79.0,0.0,0,No,Self-employed,Rural,0.0,,Unknown,0
+Male,50.0,0.0,0,No,,Urban,75.88,,never smoked,0
+Male,52.0,0.0,0,,Self-employed,Urban,69.9302400414687,34.34142639526944,never smoked,0
+Male,51.0,0.0,0,No,children,,,0.0,Unknown,0
+Male,15.0,0.0,0,No,,Urban,95.1692856545485,26.10617859049654,,0
+Female,63.0,1.0,1,Yes,Private,Rural,,,formerly smoked,0
+,79.0,0.0,1,No,Private,Urban,205.3851941525823,,smokes,1
+Male,81.0,0.0,0,Yes,Self-employed,,88.68460787708521,31.2,never smoked,1
+Female,58.0,0.0,0,Yes,Self-employed,Urban,192.430199745584,150.0,never smoked,1
+Female,55.0,0.0,1,Yes,Self-employed,Urban,,,formerly smoked,0
+Male,51.0,1.0,1,Yes,Self-employed,Urban,,150.0,smokes,1
+Female,38.0,1.0,1,Yes,Self-employed,,0.0,23.6,formerly smoked,1
+Female,57.0,0.0,1,No,Self-employed,Urban,90.14780836299508,150.0,,0
+Male,12.0,0.0,0,Yes,Private,Rural,,,smokes,0
+Male,41.0,1.0,1,,Govt_job,Urban,,29.68295558700225,,0
+Female,57.0,1.0,0,Yes,Govt_job,Urban,,,never smoked,1
+Male,23.0,0.0,0,Yes,Private,Urban,197.0017335452684,,Unknown,0
+Female,66.0,0.0,0,No,Self-employed,,,27.01549529878249,smokes,1
+Female,75.0,0.0,0,No,,,,,Unknown,1
+Female,4.0,1.0,1,Yes,Private,Urban,900.0,150.0,Unknown,1
+Male,80.0,1.0,1,Yes,Self-employed,,900.0,,smokes,0
+Male,48.0,0.0,1,,children,Urban,900.0,27.1,Unknown,1
+Male,47.0,0.0,0,No,Self-employed,Rural,,,smokes,0
+Female,58.0,0.0,0,Yes,Self-employed,Urban,103.4355176270386,0.0,formerly smoked,0
+Female,48.0,1.0,1,No,Self-employed,Rural,,,never smoked,1
+Female,50.0,0.0,1,Yes,Govt_job,Urban,,,never smoked,0
+Female,59.0,1.0,0,Yes,Self-employed,Urban,,,Unknown,0
+,63.0,1.0,1,No,children,Urban,,,smokes,1
+,69.0,1.0,1,No,,Urban,900.0,,,1
+Female,48.0,0.0,0,No,children,Rural,900.0,20.5,Unknown,1
+Female,58.0,0.0,0,No,Self-employed,Rural,59.86,26.08607553492088,formerly smoked,0
+Male,81.0,0.0,0,,Private,Urban,,31.72398061518843,Unknown,0
+Female,76.0,0.0,1,No,,Urban,,,smokes,1
+Female,29.0,0.0,1,Yes,Self-employed,Urban,65.36,29.45512978517785,never smoked,0
+Male,66.0,1.0,0,No,,,116.2308548561385,30.30968716059573,smokes,1
+Female,7.0,0.0,1,Yes,Self-employed,Rural,,150.0,formerly smoked,0
+Male,50.0,0.0,1,Yes,,,57.93,26.46472884106019,never smoked,1
+Female,23.0,1.0,1,Yes,Private,Rural,106.020244069368,,,0
+Female,48.0,0.0,0,Yes,Self-employed,Rural,,,never smoked,0
+Female,63.0,1.0,0,Yes,Private,Urban,79.92,,,1
+Female,49.0,1.0,1,Yes,Self-employed,Urban,,33.34174083370711,Unknown,1
+Female,50.0,0.0,1,Yes,Govt_job,Urban,124.45,,never smoked,1
+Male,37.0,1.0,0,Yes,Self-employed,Rural,900.0,0.0,smokes,0
+,50.0,0.0,0,,Private,,,,never smoked,0
+Male,22.0,1.0,0,No,Private,,0.0,26.25016960046681,formerly smoked,0
+Male,60.0,1.0,0,Yes,Self-employed,Urban,59.3533676893455,28.67881754003155,Unknown,0
+Female,76.0,1.0,1,Yes,Private,Urban,,,never smoked,0
+Female,27.0,0.0,1,No,,Rural,0.0,150.0,smokes,1
+Female,61.0,1.0,0,No,Self-employed,Urban,,150.0,smokes,1
+Female,31.0,0.0,1,,Govt_job,Urban,,,,1
+Female,16.0,0.0,0,,,Urban,,0.0,smokes,1
+Male,69.0,0.0,1,Yes,,Rural,,,smokes,1
+Female,26.0,0.0,0,Yes,,Urban,,,smokes,1
+Male,64.0,1.0,0,Yes,Private,Urban,,27.4,never smoked,1
+Female,47.0,0.0,0,No,Private,Rural,,,formerly smoked,0
+Female,5.0,1.0,0,No,Private,Rural,71.43,,never smoked,1
+Female,39.0,1.0,1,No,children,Urban,97.89,,smokes,1
+Male,56.0,0.0,1,Yes,Self-employed,Urban,185.17,40.4,Unknown,1
+,69.0,1.0,1,Yes,Private,Urban,,0.0,Unknown,1
+Female,29.0,0.0,0,Yes,,Urban,,,formerly smoked,0
+Male,57.0,0.0,1,Yes,Self-employed,Urban,,,smokes,1
+,72.0,0.0,0,No,Self-employed,Rural,95.2,,smokes,1
+Female,78.0,1.0,0,Yes,Private,Urban,,24.13938226793997,smokes,1
+Female,47.0,1.0,1,No,Self-employed,Urban,136.8,,Unknown,0
+Male,72.0,0.0,1,No,Private,Rural,98.75642518739832,,Unknown,1
+,47.0,0.0,0,Yes,Self-employed,,103.435065855856,25.15082311837899,formerly smoked,0
+Female,52.0,0.0,1,Yes,Private,Urban,75.86800283636276,,never smoked,1
+,76.0,1.0,0,No,Private,Urban,900.0,,never smoked,1
+Female,29.0,1.0,0,Yes,Self-employed,Rural,63.69,,never smoked,0
+Female,40.0,0.0,1,No,Govt_job,Rural,,,formerly smoked,1
+,19.0,1.0,0,Yes,,,,35.61253355869611,smokes,0
+Male,1.0,1.0,0,No,Govt_job,Urban,94.10094600778949,0.0,Unknown,1
+Female,10.0,1.0,0,Yes,,,900.0,,smokes,0
+,40.0,1.0,1,,Govt_job,Urban,100.35,28.1,Unknown,0
+,75.0,1.0,1,Yes,Private,Urban,100.8155263522293,28.2,Unknown,0
+Female,32.0,0.0,1,Yes,children,,,31.15628530500248,Unknown,1
+Male,66.0,0.0,0,No,Private,Rural,202.3938266455048,,formerly smoked,0
+Female,70.0,0.0,0,,Private,Urban,,,Unknown,1
+Male,79.0,1.0,1,No,Private,Urban,,22.6,Unknown,1
+Female,44.0,1.0,0,Yes,children,Urban,,37.01573599918264,,0
+Female,43.0,1.0,1,Yes,,Rural,95.93,,smokes,0
+Male,60.0,0.0,0,Yes,Govt_job,Urban,,,never smoked,0
+Male,48.0,0.0,0,Yes,Self-employed,Rural,,,Unknown,1
+Female,38.0,0.0,0,No,,Urban,,,smokes,0
+Female,74.0,1.0,1,,children,Urban,0.0,27.7,formerly smoked,0
+Male,54.0,0.0,1,Yes,Govt_job,Urban,87.85,31.1,never smoked,1
+,45.0,1.0,0,No,Govt_job,Rural,0.0,,smokes,1
+Male,34.0,1.0,1,,Govt_job,Urban,,37.6,,1
+Female,37.0,1.0,0,No,Private,Urban,0.0,39.4,never smoked,1
+Female,70.0,0.0,0,No,,Urban,900.0,,Unknown,1
+Male,70.0,0.0,0,Yes,Self-employed,Rural,0.0,0.0,Unknown,0
+Male,18.0,0.0,0,,children,Rural,900.0,,smokes,0
+Female,49.0,1.0,0,,Self-employed,,139.0535996962474,,,1
+Female,66.0,0.0,0,No,,,,,smokes,1
+Male,39.0,0.0,0,No,Private,Urban,0.0,,Unknown,0
+Male,37.0,1.0,0,No,children,Urban,78.19437682559077,,smokes,0
+Male,77.0,1.0,0,No,Self-employed,Urban,,,never smoked,0
+Male,76.0,1.0,0,,Self-employed,Urban,0.0,35.8661470087611,smokes,0
+Male,29.0,0.0,0,,,Urban,,,Unknown,0
+,59.0,0.0,1,Yes,Private,Rural,,150.0,Unknown,0
+Female,71.0,1.0,0,,Govt_job,Rural,,,never smoked,1
+Female,30.0,1.0,0,,Self-employed,Rural,113.85,150.0,smokes,1
+Female,9.0,1.0,0,No,Govt_job,,131.8513575114153,25.5,smokes,1
+Female,78.0,1.0,1,No,Self-employed,,131.7439742475072,,never smoked,0
+,78.0,0.0,0,No,Self-employed,Urban,79.86498034185868,,never smoked,1
+Female,51.0,0.0,0,No,,Rural,225.3893902015442,43.1,Unknown,1
+Female,48.0,1.0,0,,Govt_job,Rural,,,never smoked,1
+Female,25.0,1.0,0,No,Self-employed,Rural,0.0,,smokes,1
+Female,51.0,1.0,0,Yes,,Rural,94.35889765453081,29.9,Unknown,0
+Male,58.0,0.0,0,,Govt_job,Rural,0.0,31.4,never smoked,0
+Female,54.0,0.0,1,Yes,Private,,,,smokes,1
+Male,58.0,1.0,1,No,Self-employed,Rural,0.0,,smokes,0
+Male,27.0,1.0,1,No,children,Urban,,20.36050723222749,Unknown,0
+Male,40.0,1.0,0,No,Private,Rural,,,Unknown,1
+Male,39.0,1.0,1,No,,Urban,77.54,,never smoked,0
+Male,65.0,1.0,1,Yes,Self-employed,Urban,,,formerly smoked,0
+Male,1.72,1.0,0,Yes,Private,Urban,75.79,,formerly smoked,1
+Female,44.0,1.0,1,Yes,children,Urban,,,smokes,1
+Male,41.0,1.0,1,Yes,Govt_job,,,150.0,Unknown,1
+Female,55.0,1.0,0,,Govt_job,Urban,97.4,44.6,Unknown,1
+Male,68.0,1.0,1,,children,Urban,,39.3,never smoked,0
+,71.0,0.0,1,Yes,Self-employed,Rural,,30.66352460078086,,1
+Female,17.0,1.0,0,Yes,Govt_job,Rural,,,never smoked,1
+Male,43.0,0.0,1,Yes,Private,Urban,,,never smoked,0
+Female,63.0,1.0,0,No,children,Urban,,,Unknown,0
+Female,47.0,1.0,0,No,children,Rural,,,formerly smoked,0
+Female,3.0,1.0,0,Yes,Self-employed,,98.96617190194212,0.0,formerly smoked,0
+Female,67.0,1.0,0,,Self-employed,Urban,,29.72642312551455,smokes,0
+Female,45.0,1.0,0,No,children,Rural,64.14,,formerly smoked,1
+,37.0,0.0,1,No,Self-employed,,0.0,,never smoked,1
+Male,80.0,0.0,1,Yes,Self-employed,Urban,250.9899030475573,30.5,never smoked,0
+Male,1.4,0.0,1,No,,Urban,126.18,,Unknown,0
+Male,65.0,0.0,0,,Private,Urban,900.0,28.6131223920725,smokes,1
+,13.0,0.0,0,Yes,Private,,,,Unknown,0
+Male,32.0,0.0,1,Yes,,Urban,92.30163924822148,,smokes,0
+Female,7.0,1.0,1,No,Private,Rural,88.6,,never smoked,0
+,78.0,1.0,0,No,Private,Rural,,150.0,Unknown,1
+Female,79.0,0.0,0,No,Govt_job,,110.85,24.1,smokes,0
+Female,58.0,1.0,1,Yes,Govt_job,Rural,,0.0,formerly smoked,1
+Female,63.0,1.0,0,Yes,Private,Urban,,,,1
+Male,79.0,0.0,0,Yes,Private,Rural,,,never smoked,0
+Male,33.0,1.0,1,Yes,Govt_job,Urban,0.0,47.05633061694377,smokes,1
+Female,51.0,1.0,0,Yes,Self-employed,Rural,,31.4080198303327,Unknown,0
+Female,62.0,0.0,1,Yes,Private,Urban,180.63,31.8,formerly smoked,1
+Female,65.0,1.0,1,No,,Urban,216.8315791365671,,never smoked,0
+Female,82.0,0.0,0,No,children,Urban,,,never smoked,0
+Male,61.0,0.0,0,No,Self-employed,,,,never smoked,1
+Male,52.0,1.0,1,Yes,Private,Urban,229.3817772413794,,smokes,0
+Male,75.0,1.0,1,No,Private,Rural,,150.0,Unknown,1
+,78.0,1.0,0,No,Private,Urban,,25.85467091775736,Unknown,0
+Female,57.0,1.0,0,No,Private,Rural,,,,0
+Male,48.0,1.0,0,Yes,Self-employed,,0.0,,Unknown,1
+Male,56.0,0.0,0,No,Self-employed,Rural,,,smokes,0
+Female,67.0,0.0,0,No,children,Urban,900.0,,Unknown,1
+Male,58.0,1.0,0,Yes,children,Rural,,,Unknown,0
+Male,24.0,0.0,1,Yes,,,121.5058375265215,38.5,formerly smoked,1
+,51.0,1.0,0,No,Govt_job,Rural,,28.4,Unknown,1
+,81.0,0.0,1,No,Self-employed,Urban,,,Unknown,0
+Female,66.0,0.0,1,Yes,children,Rural,151.16,,never smoked,1
+Female,11.0,1.0,1,No,Private,Urban,122.75,,never smoked,0
+Male,23.0,1.0,0,No,,Rural,0.0,150.0,smokes,1
+Male,38.0,0.0,1,Yes,Private,Rural,,,never smoked,1
+Male,4.0,0.0,0,No,Self-employed,Urban,0.0,21.2,never smoked,1
+Female,58.0,1.0,0,No,,,,,smokes,0
+Female,78.0,0.0,1,,Self-employed,Urban,58.56378262325147,0.0,formerly smoked,1
+Female,42.0,1.0,1,Yes,Self-employed,Urban,68.19,31.23367243475253,never smoked,1
+Male,10.0,0.0,0,Yes,Self-employed,Urban,125.1948399942715,,,1
+Male,70.0,1.0,0,No,Govt_job,Rural,72.2100269011288,22.8,formerly smoked,0
+,46.0,0.0,1,Yes,Private,,900.0,42.50434086035045,formerly smoked,0
+,7.0,1.0,0,Yes,children,Urban,,,formerly smoked,1
+Female,46.0,1.0,0,No,Govt_job,Rural,,,smokes,0
+Male,72.0,0.0,0,Yes,Govt_job,Urban,221.79,29.18107464617696,,1
+Male,60.0,1.0,0,No,children,Urban,0.0,,smokes,1
+Male,71.0,0.0,1,,,,,,Unknown,0
+Male,43.0,1.0,0,,Govt_job,Urban,83.20461990528007,,Unknown,1
+Male,78.0,0.0,1,No,Govt_job,Rural,,24.02480990919761,smokes,0
+Female,20.0,0.0,1,Yes,Private,Rural,184.25,0.0,Unknown,0
+Female,71.0,0.0,0,Yes,Self-employed,,,150.0,smokes,1
+Female,69.0,0.0,1,,Govt_job,Urban,,22.8,smokes,1
+Male,31.0,1.0,1,,Private,Urban,,43.40411813041769,never smoked,1
+Female,23.0,0.0,0,Yes,Self-employed,Rural,,150.0,smokes,1
+Male,36.0,1.0,1,No,children,Rural,0.0,,Unknown,1
+Female,18.0,1.0,1,Yes,Self-employed,Rural,107.9757327429179,37.40484839476739,never smoked,1
+,63.0,0.0,1,No,children,Urban,,31.07603643475684,Unknown,0
+Male,71.0,0.0,0,Yes,children,Urban,,32.4,smokes,1
+Male,74.0,0.0,0,Yes,children,Rural,202.4763284100481,,smokes,1
+Male,55.0,1.0,0,No,Self-employed,Urban,,,smokes,1
+,64.0,0.0,1,Yes,Private,Urban,,23.43144041486718,,1
+Female,19.0,0.0,1,No,,Rural,,38.18911856091155,Unknown,0
+Male,40.0,1.0,0,No,Private,Rural,0.0,,Unknown,0
+Female,8.0,0.0,0,Yes,Private,Urban,106.51,,formerly smoked,0
+,5.0,1.0,1,Yes,,Urban,,150.0,Unknown,0
+Female,31.0,0.0,0,Yes,children,Rural,76.26,35.6,Unknown,0
+Male,50.0,0.0,0,Yes,Govt_job,,77.65,,smokes,0
+Female,33.0,1.0,0,No,Self-employed,Rural,900.0,30.91680713070146,formerly smoked,0
+,33.0,1.0,1,Yes,Private,Urban,79.91,,never smoked,0
+Male,22.0,1.0,1,,Self-employed,Rural,,,,1
+Male,23.0,1.0,1,No,Govt_job,Urban,93.74,0.0,smokes,1
+Male,81.0,1.0,0,Yes,Self-employed,Urban,0.0,150.0,never smoked,0
+Male,39.0,0.0,1,Yes,children,Urban,0.0,,smokes,1
+Female,70.0,0.0,0,Yes,Self-employed,Urban,,34.29475247580606,never smoked,0
+Male,63.0,0.0,1,No,Self-employed,Urban,,150.0,,0
+,43.0,1.0,1,No,,,143.2043809506628,,Unknown,1
+Male,57.0,1.0,1,No,,Urban,,,formerly smoked,1
+Male,65.0,1.0,1,Yes,Self-employed,Urban,,,smokes,1
+Female,51.0,1.0,0,Yes,children,Urban,,26.2,Unknown,1
+Female,38.0,0.0,0,No,Self-employed,Urban,102.2493957496838,0.0,never smoked,1
+Female,37.0,0.0,0,,,Urban,,,Unknown,1
+Female,22.0,0.0,1,Yes,Self-employed,,,29.97579788419547,never smoked,1
+Female,51.0,1.0,0,No,Private,Urban,,,smokes,1
+Female,71.0,1.0,0,No,Self-employed,,,,smokes,0
+Female,61.0,1.0,1,Yes,Private,,,,Unknown,0
+,76.0,1.0,0,Yes,Self-employed,Rural,96.29,,Unknown,1
+Female,23.0,1.0,1,No,Self-employed,Rural,0.0,,Unknown,1
+Male,55.0,0.0,1,Yes,Self-employed,,900.0,,Unknown,1
+Male,70.0,1.0,0,Yes,Govt_job,,900.0,,Unknown,1
+Male,67.0,1.0,0,Yes,Self-employed,Urban,0.0,36.36319636522155,never smoked,0
+Female,76.0,1.0,1,No,Private,Rural,209.58,,smokes,1
+Female,73.0,1.0,1,Yes,Self-employed,Rural,232.1260768373847,0.0,formerly smoked,1
+Female,81.0,0.0,1,No,Govt_job,Urban,,,Unknown,0
+Female,69.0,1.0,0,No,children,Rural,61.75123290194558,,never smoked,0
+Male,77.0,1.0,0,No,,Rural,,150.0,,0
+Male,32.0,1.0,0,Yes,Self-employed,Urban,85.62,0.0,never smoked,0
+,60.0,1.0,0,Yes,Govt_job,,97.43,,never smoked,1
+Female,72.0,0.0,1,No,Private,Urban,,,never smoked,1
+Female,72.0,1.0,0,No,Govt_job,Rural,126.6706025123517,0.0,smokes,0
+Female,71.0,1.0,1,Yes,Private,Rural,,150.0,smokes,1
+Female,72.0,1.0,1,Yes,Govt_job,Urban,0.0,,Unknown,0
+Male,79.0,1.0,0,No,Govt_job,,226.98,29.53911470289269,formerly smoked,1
+,59.0,1.0,0,Yes,Private,Rural,,33.66305418964212,Unknown,1
+Male,70.0,0.0,0,No,Private,Urban,,,never smoked,0
+Male,12.0,1.0,0,Yes,children,Rural,91.45083818409569,25.4,Unknown,0
+Female,8.0,0.0,1,Yes,children,Urban,110.89,,formerly smoked,1
+Female,80.0,0.0,1,Yes,Private,,,29.49214862783624,never smoked,1
+Male,78.0,0.0,0,Yes,Self-employed,Rural,,,never smoked,1
+Male,53.0,1.0,0,No,Private,,900.0,29.77743504675529,formerly smoked,1
+Male,20.0,1.0,0,Yes,children,Urban,,,smokes,1
+Male,57.0,0.0,1,,Private,Rural,,,Unknown,1
+Female,45.0,0.0,1,Yes,Private,Urban,900.0,0.0,never smoked,0
+Male,66.0,1.0,0,No,,Urban,96.97407726110016,24.97294701024287,Unknown,0
+Female,50.0,0.0,1,Yes,children,Rural,104.2085593281719,,formerly smoked,0
+,22.0,0.0,0,No,Self-employed,Urban,58.38,,never smoked,0
+Female,71.0,0.0,1,No,Govt_job,Rural,,0.0,formerly smoked,1
+Female,34.0,1.0,0,Yes,Self-employed,Rural,,150.0,Unknown,1
+Male,54.0,0.0,0,Yes,Private,Urban,0.0,25.52787662665069,Unknown,0
+Female,12.0,1.0,1,Yes,Self-employed,Urban,,,smokes,0
+Male,70.0,0.0,1,No,,Rural,900.0,,,0
+Male,69.0,0.0,0,No,,Urban,195.23,27.58870763777043,never smoked,0
+Male,44.0,1.0,0,Yes,Self-employed,Rural,,,never smoked,1
+Male,68.0,1.0,1,Yes,,Rural,270.5795580835463,,,0
+Male,51.0,1.0,1,No,Self-employed,Rural,0.0,,Unknown,1
+Female,31.0,1.0,0,Yes,children,Urban,,,smokes,1
+,81.0,1.0,0,No,children,Rural,91.54,,never smoked,0
+Male,2.0,1.0,1,,Private,Urban,,17.4,,1
+Male,56.0,0.0,0,No,Private,,900.0,0.0,formerly smoked,0
+,80.0,1.0,0,Yes,Private,Urban,0.0,0.0,formerly smoked,0
+Male,49.0,0.0,1,No,Self-employed,Rural,107.8157199943289,,Unknown,1
+Male,60.0,1.0,1,Yes,Private,Rural,86.34,22.1,smokes,0
+Female,60.0,0.0,1,No,Self-employed,Urban,,31.55652087512702,smokes,0
+Female,63.0,0.0,0,No,,Urban,226.9747815756919,150.0,formerly smoked,0
+Female,53.0,1.0,0,,Self-employed,Rural,,150.0,smokes,0
+Female,47.0,0.0,1,No,children,Rural,,,never smoked,0
+Female,4.0,0.0,0,No,children,Urban,0.0,,never smoked,1
+Male,78.0,0.0,1,,Self-employed,,216.3214971981004,,,1
+Male,81.0,0.0,0,No,Private,Urban,,0.0,Unknown,0
+Male,1.32,0.0,0,No,,Rural,70.37,,smokes,0
+Male,69.0,1.0,0,Yes,Private,Urban,,,never smoked,0
+Female,43.0,0.0,1,Yes,children,,,,never smoked,0
+,47.0,0.0,0,Yes,Private,,,150.0,smokes,0
+Female,34.0,0.0,0,Yes,Govt_job,,,,Unknown,1
+Female,63.0,1.0,0,Yes,,Rural,,150.0,Unknown,0
+,54.0,1.0,0,No,,Urban,0.0,28.5,never smoked,1
+Male,18.0,0.0,0,Yes,Private,Urban,80.33,19.7,Unknown,0
+,79.0,0.0,1,No,children,Urban,93.05,,smokes,1
+Male,47.0,0.0,1,No,Self-employed,Rural,,,Unknown,0
+Female,81.0,1.0,1,No,,Urban,0.0,,smokes,0
+Female,34.0,0.0,0,Yes,Self-employed,Urban,,28.4,Unknown,0
+Female,67.0,1.0,1,No,children,Rural,900.0,,never smoked,1
+Male,9.0,1.0,1,No,Private,Urban,,,formerly smoked,0
+Male,38.0,0.0,1,Yes,Self-employed,Rural,196.01,0.0,formerly smoked,0
+Male,71.0,0.0,0,Yes,Private,Urban,102.87,,smokes,1
+,69.0,1.0,0,No,Govt_job,Urban,900.0,,formerly smoked,0
+Male,28.0,1.0,1,Yes,children,Urban,,22.7,Unknown,0
+Female,8.0,1.0,0,,Self-employed,Urban,113.8340378405693,20.51192333165525,never smoked,1
+,13.0,1.0,0,,Self-employed,Urban,61.01200892334324,,smokes,1
+,43.0,0.0,1,No,,Rural,,,smokes,0
+,54.0,0.0,1,Yes,,Rural,,,formerly smoked,1
+Male,47.0,0.0,1,No,children,Rural,63.90382447801836,,formerly smoked,1
+Male,5.0,0.0,0,,Private,Urban,,,smokes,0
+Female,13.0,1.0,0,,Self-employed,Urban,,19.5,Unknown,0
+,42.0,0.0,0,Yes,Private,,,38.2,smokes,0
+Female,35.0,1.0,1,Yes,Private,Urban,85.88052302885102,,never smoked,0
+Male,53.0,0.0,1,,Self-employed,Urban,,,Unknown,1
+Female,73.0,1.0,1,Yes,Self-employed,,66.67199799701297,,formerly smoked,0
+Female,63.0,1.0,1,Yes,Self-employed,Rural,,,never smoked,1
+Male,17.0,0.0,0,No,Private,Urban,,,never smoked,1
+Female,62.0,1.0,0,Yes,Self-employed,,60.2,27.67595550029493,Unknown,1
+Female,80.0,0.0,0,Yes,Govt_job,Urban,60.5636284159812,45.0,formerly smoked,1
+Female,60.0,1.0,1,Yes,Self-employed,,,37.8,Unknown,0
+Male,59.0,0.0,1,No,Self-employed,,61.10955387204724,,never smoked,0
+,71.0,0.0,1,,Govt_job,Urban,,,formerly smoked,1
+,68.0,1.0,0,No,Self-employed,Urban,82.06,,Unknown,0
+Male,18.0,1.0,1,Yes,children,,128.7070797579271,22.32484852859932,smokes,1
+,46.0,1.0,0,Yes,Self-employed,Rural,,49.04184091526158,never smoked,1
+Male,80.0,0.0,0,,Govt_job,Rural,74.9,,Unknown,1
+Male,71.0,0.0,0,Yes,Self-employed,Rural,201.495595255283,,Unknown,0
+Female,32.0,0.0,1,,children,,79.34,24.59033294909883,smokes,0
+,70.0,1.0,0,No,Private,Urban,,0.0,never smoked,0
+Male,19.0,1.0,1,Yes,Private,Rural,141.6071880147082,,,0
+Male,45.0,0.0,1,Yes,Private,Urban,,20.68937913822003,,1
+Female,44.0,1.0,0,No,Self-employed,Urban,,,Unknown,1
+,20.0,0.0,1,No,children,Urban,104.1698734182757,27.8,never smoked,0
+Female,73.0,0.0,0,No,children,Rural,,27.9,,0
+Female,69.0,0.0,0,Yes,,Rural,,150.0,Unknown,1
+Female,30.0,1.0,0,No,children,Rural,,0.0,Unknown,1
+Female,28.0,1.0,1,Yes,Private,Rural,,,never smoked,1
+Male,32.0,0.0,0,No,children,Urban,,,smokes,0
+Male,26.0,0.0,1,Yes,Private,Urban,75.29,,Unknown,1
+Female,62.0,1.0,0,Yes,Self-employed,Urban,,0.0,smokes,1
+Male,52.0,1.0,1,No,Self-employed,Urban,84.39184783505495,150.0,never smoked,1
+Female,79.0,0.0,1,No,Govt_job,Rural,70.54934978594086,,never smoked,1
+Male,80.0,1.0,1,No,Self-employed,,,29.74766452139894,smokes,0
+Female,75.0,1.0,0,,children,Rural,201.76,,never smoked,1
+Female,38.0,1.0,1,No,Govt_job,Urban,,39.84833212994534,smokes,1
+,53.0,0.0,1,,Self-employed,Urban,0.0,,smokes,0
+Female,49.0,0.0,1,Yes,Self-employed,Urban,,,,0
+Male,17.0,1.0,1,No,Private,,,,never smoked,0
+Male,24.0,0.0,1,,Self-employed,Rural,97.55,26.2,Unknown,1
+Female,56.0,1.0,0,Yes,children,Rural,72.34072934711558,150.0,Unknown,1
+Male,64.0,0.0,0,Yes,,Urban,81.6,,never smoked,0
+,52.0,1.0,0,,children,Urban,,150.0,Unknown,0
+Female,23.0,0.0,1,Yes,Private,Rural,0.0,0.0,formerly smoked,0
+Male,33.0,0.0,1,Yes,Self-employed,Urban,,,,1
+Male,56.0,1.0,1,No,Self-employed,Urban,77.49,,never smoked,0
+Male,61.0,1.0,1,,children,Rural,900.0,32.2,smokes,1
+Male,73.0,0.0,1,No,,Rural,223.4138287507539,,never smoked,1
+Male,68.0,0.0,0,Yes,Self-employed,,,,smokes,0
+Male,37.0,0.0,1,No,Private,Urban,,,,1
+Male,53.0,0.0,1,Yes,Self-employed,Rural,79.87,32.37834459343285,smokes,1
+Female,31.0,1.0,0,,Private,Rural,,27.15520951195771,Unknown,0
+Female,74.0,1.0,0,Yes,Private,Urban,0.0,25.94810175213295,smokes,1
+Female,57.0,1.0,0,No,,Urban,,,never smoked,1
+Female,1.16,0.0,0,No,Govt_job,Urban,60.98,17.2,smokes,1
+,15.0,1.0,1,Yes,Self-employed,Rural,0.0,28.48185780271369,smokes,0
+,7.0,0.0,0,Yes,Private,,81.91118515140504,22.3,,0
+Male,19.0,0.0,0,No,Self-employed,Urban,,26.17526783225667,smokes,1
+Female,0.88,1.0,1,Yes,children,,156.5523833438969,,,1
+Male,61.0,0.0,0,Yes,Self-employed,Rural,115.4730623877752,35.51595735759558,Unknown,0
+Female,60.0,1.0,1,No,,,,36.0,formerly smoked,0
+Female,0.32,1.0,0,Yes,Self-employed,Rural,,16.0,,1
+Male,55.0,1.0,0,Yes,Self-employed,Urban,,,,1
+,82.0,1.0,1,No,,,900.0,,Unknown,1
+Male,79.0,1.0,0,No,Private,Rural,72.02308577230593,,Unknown,1
+Female,3.0,1.0,0,Yes,Private,Urban,,,never smoked,1
+Female,29.0,0.0,1,Yes,,Urban,,,smokes,0
+Female,44.0,0.0,1,Yes,Self-employed,Urban,,24.6,never smoked,0
+Male,59.0,0.0,1,Yes,Private,Rural,0.0,,never smoked,0
+,56.0,0.0,1,,Self-employed,Urban,,150.0,Unknown,0
+Male,42.0,1.0,1,No,children,Rural,,,smokes,1
+Female,42.0,1.0,1,No,Govt_job,Urban,206.4312913335192,71.9,smokes,0
+Male,59.0,0.0,1,Yes,Private,,,34.57457857733195,never smoked,1
+Female,12.0,1.0,1,No,children,Urban,0.0,,smokes,1
+Male,55.0,0.0,0,No,Govt_job,,,,smokes,1
+Male,22.0,0.0,1,Yes,Private,,,,Unknown,1
+Male,81.0,1.0,1,Yes,Private,Rural,,25.0,never smoked,0
+Female,21.0,0.0,0,Yes,Govt_job,Urban,,,smokes,1
+Female,32.0,0.0,1,Yes,Private,Rural,78.64542711400165,,smokes,1
+Female,75.0,0.0,0,Yes,Govt_job,Urban,900.0,,smokes,0
+Male,11.0,1.0,1,Yes,Private,Urban,,,,0
+Female,30.0,0.0,1,Yes,Self-employed,Rural,73.69,,smokes,0
+Male,50.0,1.0,0,No,Private,Urban,167.41,31.04448473550742,Unknown,0
+Male,39.0,0.0,1,,Private,Rural,,,never smoked,0
+Male,27.0,1.0,1,Yes,,Urban,0.0,,never smoked,1
+,33.0,0.0,1,No,Private,Urban,74.88,,,0
+Male,1.8,0.0,1,No,Private,Urban,102.34,150.0,smokes,0
+Female,71.0,0.0,1,Yes,children,,63.08449011303819,,Unknown,1
+Male,62.0,1.0,1,Yes,Private,Urban,,0.0,smokes,1
+Female,40.0,1.0,0,No,Govt_job,,,27.08164067927942,smokes,1
+Male,63.0,0.0,0,Yes,Private,Urban,900.0,42.2,Unknown,1
+Female,81.0,0.0,0,No,Self-employed,Urban,0.0,,formerly smoked,0
+Female,69.0,1.0,1,,Govt_job,Rural,87.30846690209395,0.0,smokes,0
+Female,19.0,0.0,1,No,children,Rural,,,Unknown,1
+Female,67.0,0.0,1,No,Private,Urban,,,formerly smoked,1
+Female,37.0,0.0,1,,Private,Urban,,,never smoked,1
+Male,79.0,1.0,0,No,Private,Urban,228.7,,never smoked,0
+Male,43.0,1.0,0,No,Private,Rural,,,never smoked,1
+Male,6.0,0.0,0,Yes,children,,,20.3,formerly smoked,0
+Female,32.0,1.0,0,Yes,Private,Rural,76.32037107748312,43.7,,1
+Female,42.0,1.0,1,No,Private,Urban,93.79,,smokes,1
+Male,81.0,0.0,1,Yes,Govt_job,Urban,900.0,0.0,never smoked,1
+Male,24.0,1.0,0,No,Govt_job,Urban,900.0,,Unknown,1
+,31.0,0.0,1,,Private,Urban,,24.6,never smoked,1
+Female,77.0,1.0,1,Yes,children,Rural,,,smokes,1
+Male,55.0,1.0,1,Yes,children,Urban,213.1464002612401,,smokes,1
+,78.0,0.0,0,Yes,Self-employed,Urban,,,never smoked,1
+Female,42.0,0.0,0,No,Private,Urban,0.0,150.0,,0
+Male,80.0,1.0,1,,Self-employed,Urban,68.56,26.2,never smoked,1
+,19.0,0.0,0,No,Private,Urban,,25.8,,1
+,59.0,0.0,1,No,Private,Urban,,,formerly smoked,1
+Male,55.0,1.0,1,Yes,Private,Urban,,,,1
+Male,14.0,1.0,1,Yes,Govt_job,Urban,86.6390476196528,,Unknown,1
+,12.0,1.0,0,Yes,,Urban,87.18255445903421,,smokes,0
+Male,54.0,0.0,1,,Self-employed,Rural,0.0,,Unknown,0
+Male,64.0,0.0,1,Yes,Private,Urban,,,,1
+Female,74.0,1.0,1,,Self-employed,Urban,87.11,24.8,never smoked,0
+Female,68.0,1.0,0,,Private,Urban,,,never smoked,0
+Female,80.0,0.0,1,No,Private,Rural,,23.23597651502757,smokes,0
+Male,23.0,0.0,1,No,Private,Rural,900.0,,never smoked,1
+,54.0,1.0,1,,Private,Rural,111.1030121533827,,never smoked,1
+Male,54.0,1.0,1,,Self-employed,Rural,107.47,0.0,formerly smoked,0
+Female,21.0,1.0,1,No,Self-employed,Urban,,26.4776621856928,Unknown,0
+Female,66.0,1.0,1,No,,,,,smokes,0
+Female,82.0,1.0,1,Yes,Govt_job,Urban,,,,1
+Male,49.0,0.0,1,,Private,Rural,,30.08655979757168,Unknown,1
+Male,57.0,1.0,1,No,Self-employed,Rural,,,smokes,1
+Male,21.0,0.0,0,Yes,Self-employed,Rural,,,never smoked,0
+Male,39.0,0.0,1,Yes,children,Urban,191.47,28.3,smokes,1
+Female,74.0,0.0,1,,Govt_job,Urban,71.50319737215221,31.3,Unknown,0
+Female,56.0,0.0,1,No,Self-employed,Rural,,53.96953252591621,,1
+Male,77.0,1.0,1,,Private,Urban,95.1,34.18759373529402,never smoked,1
+Male,2.0,0.0,1,Yes,Self-employed,Urban,,150.0,never smoked,0
+Male,31.0,1.0,1,,Self-employed,Rural,,150.0,never smoked,1
+Male,42.0,1.0,1,No,Self-employed,Urban,0.0,,formerly smoked,1
+Male,67.0,1.0,0,No,children,,,,Unknown,1
+Male,67.0,0.0,0,No,Govt_job,Rural,,30.84060099532075,formerly smoked,1
+,15.0,0.0,0,Yes,Private,Rural,,,never smoked,0
+Female,78.0,0.0,1,Yes,Self-employed,,,,smokes,1
+,24.0,1.0,1,No,Private,Rural,,23.8232486088146,never smoked,0
+Male,61.0,0.0,1,Yes,Self-employed,Urban,86.06,,smokes,0
+Female,61.0,1.0,1,Yes,Govt_job,Urban,79.86498441346939,,never smoked,1
+Female,43.0,1.0,1,Yes,Private,Urban,,28.04505927502816,Unknown,1
+Male,27.0,1.0,1,No,,,,23.8194121162592,smokes,1
+Female,80.0,1.0,0,,,Rural,900.0,34.85008643180831,smokes,0
+,78.0,1.0,1,No,Self-employed,Urban,0.0,,never smoked,1
+,23.0,1.0,0,Yes,Private,Rural,0.0,18.7,never smoked,0
+,64.0,0.0,1,Yes,Govt_job,Urban,93.99,,Unknown,1
+Male,2.0,1.0,1,,Self-employed,,108.4135307448591,20.0,smokes,0
+Female,77.0,0.0,1,No,children,Urban,,31.0,never smoked,0
+Female,9.0,1.0,0,No,children,Rural,60.78452535897886,150.0,smokes,0
+,26.0,1.0,1,Yes,Govt_job,Urban,,,,0
+,40.0,0.0,0,Yes,Govt_job,Urban,,25.52150651889385,Unknown,0
+Female,58.0,1.0,0,,Private,Urban,900.0,0.0,never smoked,1
+Male,57.0,0.0,1,Yes,Govt_job,Rural,,30.97032624354955,Unknown,0
+Male,4.0,0.0,0,No,children,Rural,,,Unknown,1
+Male,79.0,0.0,0,Yes,Private,Urban,0.0,,Unknown,1
+Female,28.0,0.0,1,Yes,Self-employed,Rural,,22.1,Unknown,0
+Female,53.0,1.0,1,No,children,,900.0,25.2,,0
+,61.0,0.0,0,No,Private,,,22.36996114222081,,1
+,60.0,1.0,0,Yes,children,Urban,,,Unknown,1
+Female,75.0,0.0,1,No,Govt_job,Urban,900.0,,Unknown,1
+,48.0,0.0,0,No,,,,20.30111168681681,,1
+Female,80.0,0.0,0,Yes,Govt_job,,900.0,,formerly smoked,1
+Male,31.0,1.0,1,No,Govt_job,,0.0,40.2,,0
+Female,59.0,0.0,1,No,Self-employed,Rural,200.6699332405165,35.8,,1
+Female,74.0,0.0,1,No,Private,Rural,226.7069395423547,,smokes,1
+Male,79.0,0.0,0,No,children,Rural,,,,1
+Male,43.0,0.0,0,No,,,,,smokes,1
+Female,52.0,0.0,1,No,Self-employed,Urban,119.1136799002404,24.3,Unknown,0
+Female,79.0,0.0,0,,Govt_job,,,27.7,smokes,1
+Female,40.0,0.0,0,,Private,Urban,,42.4,never smoked,0
+Female,56.0,1.0,0,No,,Urban,,,Unknown,0
+,20.0,1.0,1,Yes,Private,,,26.2,Unknown,1
+Male,57.0,0.0,0,No,Self-employed,Urban,,30.42705398903303,Unknown,1
+Female,38.0,1.0,0,No,Private,Urban,93.04867051607233,,formerly smoked,0
+Female,39.0,0.0,0,No,Private,,,,Unknown,1
+Female,52.0,1.0,0,No,Govt_job,,59.54,,never smoked,0
+Male,27.0,0.0,0,No,Private,Urban,,27.78392081083681,Unknown,1
+Male,37.0,1.0,0,Yes,,Rural,900.0,,formerly smoked,1
+Female,21.0,0.0,0,Yes,Govt_job,Rural,104.4451848671168,29.9,formerly smoked,1
+Female,38.0,0.0,1,Yes,Private,Rural,,27.9,never smoked,0
+Female,70.0,1.0,1,No,Self-employed,Rural,,24.74167326256952,smokes,0
+Male,72.0,1.0,0,Yes,children,Rural,219.91,0.0,Unknown,1
+Male,13.0,1.0,0,No,Self-employed,Urban,71.73,,never smoked,1
+,18.0,1.0,0,,Govt_job,Urban,115.7665225149617,,Unknown,0
+Female,37.0,0.0,1,No,children,Rural,91.45,25.8,Unknown,0
+Male,56.0,1.0,0,Yes,Self-employed,Urban,900.0,150.0,never smoked,0
+Male,76.0,0.0,1,No,Private,Urban,,,never smoked,0
+Male,55.0,1.0,0,No,Self-employed,Urban,,,formerly smoked,1
+Female,51.0,0.0,1,Yes,Private,Rural,0.0,,formerly smoked,0
+,14.0,1.0,1,Yes,Private,Urban,900.0,,formerly smoked,0
+Male,5.0,0.0,0,Yes,Self-employed,Rural,163.1140990162316,16.81105447981414,never smoked,0
+Male,60.0,0.0,0,,Private,Urban,67.19707398879747,,formerly smoked,1
+Male,74.0,1.0,0,Yes,Self-employed,Rural,70.28,150.0,Unknown,1
+,26.0,0.0,0,Yes,children,Rural,,150.0,never smoked,1
+Male,74.0,0.0,1,,Self-employed,Urban,900.0,,smokes,1
+Female,79.0,1.0,1,Yes,,Rural,,,never smoked,0
+Male,58.0,1.0,1,,Self-employed,,223.36,150.0,never smoked,1
+Female,70.0,0.0,1,No,Govt_job,Urban,74.04,,formerly smoked,1
+Female,66.0,0.0,1,No,Self-employed,,0.0,29.46974541859905,never smoked,0
+Male,22.0,0.0,0,Yes,children,,,24.91642935789809,smokes,0
+Male,57.0,1.0,0,,Private,Rural,221.0975060354196,150.0,,1
+,1.8,1.0,0,No,Private,Urban,,,smokes,0
+Female,82.0,0.0,1,No,,Rural,0.0,,smokes,1
+Male,38.0,0.0,1,,,Urban,76.82,,never smoked,0
+Male,49.0,0.0,1,Yes,Private,Urban,,,Unknown,1
+Female,52.0,1.0,0,Yes,Govt_job,Rural,72.43387630729109,150.0,,0
+Male,31.0,0.0,1,No,,Urban,,,never smoked,0
+Female,15.0,1.0,1,Yes,Self-employed,Urban,,0.0,formerly smoked,1
+Male,21.0,0.0,1,,Self-employed,,900.0,,smokes,1
+Male,21.0,1.0,0,Yes,Self-employed,Urban,111.61,,,0
+Male,12.0,0.0,0,,Govt_job,Urban,0.0,,smokes,0
+,20.0,1.0,1,Yes,,Urban,112.96,,smokes,0
+,65.0,1.0,0,,Self-employed,Rural,,,never smoked,1
+Male,47.0,0.0,1,,children,Rural,74.8,0.0,smokes,0
+,69.0,0.0,0,Yes,Govt_job,Rural,,24.6362497426648,,1
+Female,20.0,0.0,1,No,Private,Rural,77.96871469030609,22.35908308309923,,0
+Male,58.0,0.0,1,,Self-employed,Rural,92.62,31.63021746347344,smokes,1
+Male,72.0,0.0,0,,Self-employed,Rural,,0.0,formerly smoked,1
+,14.0,1.0,0,,Self-employed,,,30.9,smokes,0
+,55.0,0.0,1,Yes,Self-employed,Urban,88.6787466481435,26.12213891357273,Unknown,1
+Female,38.0,0.0,0,Yes,Self-employed,Rural,91.68,,smokes,1
+Male,19.0,1.0,0,,Private,Urban,,21.7,smokes,1
+Male,58.0,1.0,1,No,,Rural,,150.0,never smoked,0
+Female,35.0,1.0,0,Yes,children,Urban,,,never smoked,0
+Female,55.0,0.0,0,No,Private,Rural,,0.0,never smoked,0
+Male,48.0,1.0,1,No,Self-employed,Rural,102.7413685972447,23.3,Unknown,1
+Female,28.0,0.0,1,Yes,Private,Urban,,57.66869177726274,formerly smoked,0
+Male,40.0,1.0,0,No,Govt_job,Urban,900.0,36.00681210168158,,0
+Male,79.0,1.0,1,No,Private,Rural,0.0,150.0,smokes,0
+Female,55.0,1.0,1,Yes,,Rural,,24.8,Unknown,1
+Female,40.0,1.0,1,No,Self-employed,,,,,0
+,2.0,0.0,1,Yes,Govt_job,Urban,,20.1,smokes,1
+Male,28.0,1.0,1,No,Private,,96.81565244245628,23.7,never smoked,1
+Female,82.0,0.0,0,,,Urban,,,never smoked,1
+Male,32.0,0.0,1,Yes,Govt_job,Urban,69.92106714635847,,never smoked,0
+,30.0,0.0,0,No,Private,Urban,,,never smoked,0
+Male,17.0,0.0,1,No,Private,Urban,,,,0
+Male,75.0,1.0,1,No,Private,Rural,900.0,150.0,formerly smoked,0
+Female,80.0,0.0,0,Yes,Govt_job,Rural,,24.17365395422907,Unknown,0
+Male,22.0,0.0,1,No,Private,Rural,69.44747014536873,23.12741802269065,never smoked,1
+,52.0,0.0,0,,Private,,74.31587511759514,19.22112021228835,smokes,0
+Male,57.0,1.0,1,No,,,77.93,,smokes,0
+Female,64.0,1.0,0,No,Self-employed,Urban,,,,1
+Female,65.0,1.0,1,Yes,,Rural,900.0,,Unknown,0
+Female,71.0,1.0,1,No,children,Urban,,,smokes,0
+Male,48.0,0.0,1,Yes,Private,Rural,92.08603565042964,25.1000889228363,smokes,0
+Male,44.0,0.0,0,,Self-employed,Rural,900.0,31.2,Unknown,0
+Female,46.0,1.0,0,Yes,,Urban,78.18,,smokes,1
+,78.0,1.0,0,No,Govt_job,Urban,0.0,,Unknown,1
+Male,5.0,0.0,1,No,Govt_job,Rural,,36.67327225731489,Unknown,1
+Female,25.0,1.0,1,Yes,children,Urban,0.0,26.90498890916586,Unknown,1
+Male,19.0,0.0,0,,Self-employed,,,,smokes,1
+Male,74.0,1.0,0,Yes,Private,,219.72,150.0,never smoked,0
+Female,71.0,0.0,1,No,Govt_job,,,0.0,Unknown,0
+Male,26.0,1.0,0,No,Private,Rural,86.9862634831616,,Unknown,0
+Male,82.0,1.0,1,No,Govt_job,Urban,86.2405915802767,,never smoked,1
+Female,68.0,1.0,0,Yes,Self-employed,,104.38,,never smoked,1
+Female,41.0,0.0,1,Yes,Self-employed,Rural,99.8,31.32950961260744,smokes,0
+Female,76.0,1.0,0,No,Private,Rural,,32.74730670589639,Unknown,1
+Male,25.0,1.0,0,Yes,Govt_job,Rural,900.0,,formerly smoked,0
+Male,57.0,1.0,0,No,Self-employed,Urban,,,Unknown,0
+Male,34.0,1.0,0,Yes,,Urban,,28.56554490673017,,0
+Male,79.0,1.0,1,No,Private,Rural,60.94,,never smoked,0
+Male,64.0,0.0,0,Yes,Self-employed,Rural,,150.0,never smoked,0
+Female,51.0,0.0,1,,,,,,never smoked,1
+Male,81.0,0.0,0,No,,Rural,99.33,33.7,Unknown,0
+,51.0,1.0,0,Yes,Self-employed,Rural,,,Unknown,1
+Female,9.0,0.0,0,Yes,Private,Urban,,,smokes,1
+Female,28.0,1.0,0,Yes,Private,Urban,183.45,,smokes,1
+,36.0,1.0,1,Yes,Private,Urban,74.07507718257243,0.0,smokes,0
+,8.0,1.0,1,Yes,Self-employed,Urban,,,smokes,1
+Male,65.0,1.0,1,Yes,Self-employed,Rural,,150.0,formerly smoked,1
+Male,57.0,1.0,1,Yes,,Urban,108.0538084794745,30.36967804821974,smokes,1
+,11.0,1.0,0,,Self-employed,Rural,0.0,150.0,,0
+Female,17.0,1.0,0,,Self-employed,Rural,108.9712286307738,,never smoked,1
+Male,58.0,1.0,1,No,Self-employed,Urban,149.75,0.0,never smoked,1
+Male,32.0,1.0,0,No,Private,Urban,,150.0,formerly smoked,0
+Female,23.0,0.0,0,No,Self-employed,,,,smokes,0
+Female,57.0,1.0,1,No,,Rural,,,Unknown,1
+,65.0,1.0,1,,,Rural,,28.2,formerly smoked,0
+Female,3.0,1.0,1,Yes,Self-employed,Urban,,17.42196906677842,Unknown,1
+Male,2.0,0.0,0,No,Private,Rural,900.0,150.0,Unknown,1
+Female,34.0,0.0,0,,Private,,137.96,,smokes,0
+Male,80.0,1.0,0,No,,Urban,,35.4,Unknown,0
+,72.0,0.0,0,Yes,children,Urban,70.21737128783522,0.0,,1
+Female,55.0,0.0,1,Yes,,,0.0,,never smoked,0
+Male,68.0,1.0,0,No,Private,,92.21,,never smoked,0
+Male,41.0,1.0,1,No,children,Urban,,150.0,,0
+,35.0,0.0,0,Yes,Private,Urban,,19.55010626614345,,1
+Female,37.0,1.0,1,No,Govt_job,,,,Unknown,1
+Male,30.0,1.0,0,No,Self-employed,,,,smokes,0
+Female,61.0,1.0,1,No,Private,Rural,,,Unknown,1
+Male,57.0,0.0,0,No,children,Rural,,30.24088611499599,formerly smoked,0
+,66.0,1.0,1,,Private,Urban,,36.06348427222482,never smoked,0
+Male,76.0,1.0,0,No,Govt_job,,,,Unknown,0
+Female,15.0,1.0,1,,Govt_job,Rural,,30.19972727819091,formerly smoked,0
+Female,70.0,1.0,0,No,Private,Rural,,0.0,,1
+Male,5.0,0.0,1,No,Self-employed,Urban,84.3,,smokes,1
+Male,3.0,0.0,1,No,Govt_job,,,,Unknown,1
+Male,1.72,0.0,0,Yes,Self-employed,Urban,109.51,,Unknown,0
+Female,80.0,0.0,0,Yes,Private,Urban,75.273518856681,35.88451909324888,smokes,1
+Female,28.0,0.0,0,No,Self-employed,Rural,,28.9,smokes,0
+,39.0,0.0,0,No,Private,Urban,84.79,33.74144146948409,,0
+Male,4.0,0.0,1,No,Private,Urban,,,formerly smoked,1
+,81.0,0.0,1,Yes,Self-employed,Urban,78.7,,never smoked,0
+Female,42.0,1.0,0,No,Govt_job,Urban,139.0447956973159,27.7,Unknown,1
+Female,66.0,1.0,0,No,Private,Rural,,,Unknown,1
+Female,77.0,0.0,1,Yes,children,Urban,,,Unknown,1
+Male,68.0,0.0,0,Yes,,Urban,900.0,,,1
+Female,52.0,1.0,0,,Govt_job,Rural,80.88,,Unknown,1
+Female,78.0,1.0,0,No,Self-employed,Rural,,,never smoked,1
+Male,31.0,1.0,0,No,Private,Urban,62.68,,Unknown,0
+Male,59.0,0.0,1,Yes,,,,,formerly smoked,1
+Male,50.0,1.0,1,Yes,Self-employed,Urban,130.4254341542214,,never smoked,0
+Male,29.0,0.0,1,,Private,Rural,900.0,,smokes,1
+,14.0,0.0,0,No,Self-employed,Urban,161.28,150.0,Unknown,1
+Female,27.0,0.0,0,Yes,Self-employed,Urban,,,formerly smoked,0
+Male,1.64,1.0,1,Yes,Private,Rural,56.3,,smokes,1
+Female,58.0,1.0,1,Yes,Self-employed,Rural,191.8473479915085,27.8,Unknown,0
+Female,62.0,0.0,1,Yes,Private,,80.80082687012674,150.0,Unknown,1
+Female,74.0,0.0,1,Yes,Govt_job,Urban,,0.0,never smoked,1
+Female,23.0,0.0,1,,Self-employed,Urban,96.21610017210956,25.8,Unknown,0
+Female,37.0,1.0,0,No,Private,Rural,,,never smoked,0
+,79.0,1.0,1,No,children,Urban,,,never smoked,0
+Female,43.0,1.0,0,Yes,,,0.0,,Unknown,1
+Female,27.0,0.0,1,Yes,,Urban,,,never smoked,1
+Female,2.0,0.0,0,,children,,120.85,15.28012983486657,Unknown,0
+Male,15.0,0.0,0,Yes,Private,,,,Unknown,0
+Male,23.0,0.0,0,No,children,,,,Unknown,0
+Female,42.0,1.0,1,No,Private,Rural,900.0,,smokes,0
+Female,65.0,0.0,1,No,,Urban,,,never smoked,0
+Male,22.0,0.0,0,No,Self-employed,Rural,107.52,41.73190845078913,,0
+Male,50.0,0.0,1,Yes,Private,Urban,900.0,,smokes,1
+Male,62.0,1.0,1,No,Self-employed,Urban,,36.0,Unknown,0
+Male,78.0,1.0,0,No,Private,Rural,,,smokes,1
+,78.0,1.0,1,No,children,Urban,,,smokes,1
+,63.0,0.0,0,Yes,Self-employed,,116.7264275268304,34.5,Unknown,0
+Male,40.0,0.0,1,No,Private,Rural,0.0,29.8,never smoked,0
+Male,69.0,1.0,1,No,Self-employed,Rural,,,Unknown,1
+Male,58.0,0.0,1,Yes,Self-employed,Rural,,,smokes,1
+Male,46.0,0.0,1,No,Self-employed,Urban,,0.0,,1
+Male,69.0,0.0,1,No,children,Urban,0.0,,never smoked,0
+Male,17.0,1.0,1,Yes,children,Rural,,,,1
+Male,27.0,1.0,0,Yes,children,Urban,82.9,,Unknown,0
+Male,67.0,1.0,0,No,Self-employed,,900.0,,formerly smoked,1
+Female,40.0,0.0,1,Yes,Govt_job,Urban,,,Unknown,1
+Female,5.0,1.0,1,Yes,Self-employed,Urban,,,smokes,1
+Male,80.0,1.0,1,Yes,Private,Rural,259.63,,,1
+,77.0,1.0,1,No,Self-employed,,,,Unknown,1
+Male,54.0,1.0,1,No,Private,Urban,,28.1,formerly smoked,0
+Female,75.0,0.0,0,Yes,Govt_job,Urban,78.8,,,0
+Male,23.0,0.0,0,,children,,,,never smoked,1
+Female,73.0,0.0,1,No,Self-employed,Rural,0.0,,Unknown,1
+Female,4.0,0.0,0,,,Rural,0.0,150.0,never smoked,1
+Male,46.0,1.0,0,Yes,Govt_job,Rural,900.0,,,1
+Male,73.0,1.0,0,No,Private,Urban,0.0,,smokes,1
+Female,15.0,0.0,1,,,,,,,1
+Male,61.0,1.0,1,Yes,Self-employed,Urban,202.21,,smokes,0
+Male,76.0,1.0,1,,Self-employed,Urban,900.0,0.0,formerly smoked,0
+Male,30.0,1.0,0,No,children,Urban,,,smokes,1
+Female,1.0,1.0,0,,Govt_job,Urban,123.21,,,1
+Female,2.0,0.0,1,Yes,children,Urban,,0.0,smokes,0
+Female,26.0,0.0,0,,children,Rural,,29.4,,1
+,38.0,0.0,0,No,Govt_job,Rural,,25.98350767138687,never smoked,0
+Male,45.0,1.0,0,No,children,Urban,,,never smoked,1
+Male,37.0,1.0,1,No,children,Urban,127.71,,formerly smoked,0
+Female,49.0,0.0,0,Yes,Govt_job,Urban,,,smokes,1
+,23.0,1.0,1,Yes,Self-employed,Rural,,,never smoked,0
+Female,16.0,0.0,0,No,Govt_job,Rural,,23.01056359658026,formerly smoked,0
+,66.0,0.0,1,Yes,,Urban,96.63821104043498,,never smoked,0
+Male,58.0,1.0,1,Yes,Private,Urban,,,,1
+Male,79.0,0.0,1,Yes,Private,Urban,,28.0968346708048,,1
+Female,31.0,0.0,0,No,Self-employed,Rural,,20.5,formerly smoked,1
+Male,53.0,1.0,0,Yes,Private,Rural,,,Unknown,0
+Female,14.0,1.0,1,No,Self-employed,Urban,,,Unknown,1
+Male,36.0,0.0,0,,Private,Rural,62.67445963485899,150.0,never smoked,1
+Male,16.0,0.0,1,No,Self-employed,,74.98,,,0
+Male,51.0,1.0,1,Yes,Private,Urban,,28.0,formerly smoked,1
+Male,27.0,0.0,0,Yes,Self-employed,Rural,,,smokes,1
+Female,38.0,0.0,1,No,Govt_job,Rural,,,smokes,0
+Male,61.0,0.0,1,No,,Rural,,,smokes,0
+Male,30.0,0.0,0,,Private,Urban,,,,1
+Female,46.0,0.0,1,Yes,Private,Urban,53.52733677968057,,smokes,1
+Male,52.0,0.0,0,No,Self-employed,,0.0,,smokes,0
+Female,48.0,0.0,1,Yes,,Rural,,,Unknown,1
+,78.0,1.0,1,Yes,,Urban,,,Unknown,0
+Male,20.0,0.0,1,Yes,,Urban,,,never smoked,1
+Male,72.0,1.0,0,No,Private,Rural,,,,0
+,9.0,0.0,1,Yes,,Urban,,,smokes,0
+,41.0,0.0,0,No,Self-employed,Urban,,38.9,formerly smoked,0
+Female,54.0,1.0,1,Yes,Private,Rural,,,never smoked,1
+Male,51.0,1.0,0,Yes,,Urban,111.1640148805317,,formerly smoked,0
+Female,81.0,0.0,1,Yes,,Rural,,,formerly smoked,1
+Male,39.0,0.0,1,Yes,Govt_job,Rural,86.22761874538207,27.20295617298298,Unknown,1
+Female,42.0,1.0,0,Yes,Self-employed,Urban,900.0,,Unknown,0
+Male,49.0,1.0,0,No,children,Urban,,,never smoked,0
+Female,75.0,1.0,0,No,children,Urban,,,never smoked,0
+,31.0,0.0,1,Yes,children,Rural,,,smokes,0
+Female,45.0,0.0,0,No,Govt_job,Rural,86.99,,formerly smoked,1
+,57.0,0.0,1,Yes,Self-employed,Rural,,0.0,smokes,0
+Female,61.0,1.0,0,,Self-employed,,,150.0,,0
+Female,48.0,1.0,0,Yes,Self-employed,Urban,,,Unknown,0
+Female,24.0,1.0,1,,children,Rural,,,Unknown,1
+Female,30.0,1.0,0,Yes,Private,Rural,,,formerly smoked,1
+Male,2.0,1.0,0,,Private,,,30.73045557473102,formerly smoked,1
+Male,57.0,0.0,1,No,Self-employed,Urban,,,Unknown,1
+Female,41.0,1.0,1,Yes,Private,,,,never smoked,1
+Female,57.0,0.0,1,No,Self-employed,Urban,,0.0,,0
+Male,57.0,0.0,0,Yes,Self-employed,Rural,,,never smoked,0
+Female,48.0,1.0,0,Yes,Self-employed,Urban,,,,0
+Male,9.0,0.0,0,Yes,Private,Urban,,23.3,never smoked,0
+Female,75.0,1.0,0,Yes,Self-employed,Urban,,0.0,smokes,1
+Female,19.0,1.0,0,,Private,Urban,,22.70960028846869,,0
+Female,74.0,1.0,0,Yes,Private,Urban,,150.0,formerly smoked,0
+Male,68.0,0.0,1,Yes,Self-employed,Rural,900.0,,never smoked,0
+Female,27.0,1.0,1,No,Private,Urban,59.376909018227,,smokes,0
+Male,78.0,0.0,0,,,Urban,,23.9,never smoked,1
+Female,79.0,0.0,0,No,Private,Rural,,31.95453733833586,Unknown,1
+,81.0,0.0,0,Yes,Self-employed,Urban,80.49417155264354,15.25899531311193,formerly smoked,1
+Male,14.0,0.0,0,Yes,Private,,,20.5,smokes,0
+Male,17.0,0.0,0,Yes,Private,Urban,,,never smoked,0
+Female,22.0,0.0,1,Yes,Govt_job,Rural,79.47345291939247,26.4,Unknown,0
+Female,26.0,0.0,1,Yes,Private,Urban,,,,0
+Male,56.0,1.0,0,Yes,Private,Urban,,0.0,never smoked,0
+Male,74.0,1.0,1,Yes,children,Urban,83.5,26.7,never smoked,0
+Male,51.0,1.0,1,Yes,,Urban,88.16228448077976,43.01552405298104,never smoked,0
+Male,58.0,1.0,0,No,Self-employed,Rural,,,Unknown,0
+Female,46.0,1.0,1,No,Self-employed,,142.2826533286701,150.0,never smoked,1
+Male,31.0,1.0,0,No,Self-employed,Rural,,,never smoked,1
+Male,75.0,1.0,1,Yes,Govt_job,Rural,104.72,,,1
+Male,79.0,1.0,0,Yes,Self-employed,Urban,900.0,27.35716108890141,formerly smoked,0
+Female,55.0,1.0,0,Yes,Self-employed,Rural,900.0,29.3,Unknown,0
+Female,74.0,1.0,1,No,,Rural,184.6773648474058,,never smoked,1
+Female,53.0,1.0,0,Yes,Self-employed,Urban,900.0,35.6,Unknown,1
+Female,82.0,1.0,0,No,Self-employed,Rural,,,smokes,0
+,20.0,0.0,1,Yes,Private,Urban,79.08,,smokes,0
+Male,78.0,1.0,1,Yes,Self-employed,Rural,0.0,28.07834994538584,,1
+Female,19.0,0.0,1,No,,Rural,65.61,,formerly smoked,1
+,27.0,1.0,0,Yes,Private,Rural,900.0,27.3,never smoked,0
+Female,26.0,0.0,0,Yes,Govt_job,Rural,103.61,,Unknown,0
+Female,82.0,0.0,0,No,Private,Urban,900.0,,never smoked,1
+Female,56.0,1.0,1,Yes,,Urban,197.1,,Unknown,0
+Female,45.0,0.0,0,Yes,,Urban,113.63,,Unknown,1
+Male,51.0,1.0,0,Yes,,Rural,138.9062782995469,150.0,smokes,0
+Male,13.0,1.0,1,Yes,Private,,,,formerly smoked,1
+Female,38.0,0.0,1,Yes,Self-employed,Rural,70.53,,never smoked,1
+Male,65.0,0.0,0,Yes,Self-employed,,,,,0
+Female,1.4,1.0,1,Yes,children,Urban,,0.0,Unknown,0
+Male,80.0,0.0,1,No,,Urban,900.0,,,0
+Male,71.0,0.0,0,,Self-employed,Rural,,,smokes,1
+,43.0,0.0,1,No,Private,Rural,107.42,,smokes,1
+Female,13.0,1.0,1,Yes,Self-employed,Rural,,,,0
+Male,45.0,1.0,0,Yes,Private,Urban,,,smokes,0
+Female,33.0,1.0,0,Yes,Private,Urban,,,Unknown,1
+Male,64.0,1.0,1,Yes,children,Urban,,,,1
+Female,37.0,0.0,0,Yes,,Urban,,,formerly smoked,0
+,53.0,0.0,1,,Self-employed,Rural,,,never smoked,0
+Male,62.0,1.0,1,Yes,,Urban,,,Unknown,1
+Male,78.0,1.0,0,Yes,children,Rural,,,never smoked,0
+Male,48.0,0.0,1,No,Self-employed,Urban,84.2,150.0,never smoked,1
+Female,17.0,0.0,0,Yes,,Urban,,23.4,,1
+Female,64.0,1.0,0,Yes,Private,Rural,,,smokes,1
+,81.0,1.0,1,Yes,children,Rural,,,never smoked,1
+Female,51.0,0.0,1,Yes,Private,Urban,72.62,31.3520181545082,Unknown,0
+,0.32,1.0,1,No,Private,Rural,,17.72474697763876,,0
+Female,30.0,1.0,0,No,Private,Rural,102.9812928500255,,,0
+Female,57.0,0.0,1,No,Self-employed,Rural,,35.04250774342832,,1
+,78.0,0.0,1,No,Self-employed,Urban,219.84,,smokes,0
+Female,57.0,0.0,1,Yes,children,Urban,,31.0,,0
+Female,24.0,1.0,1,No,Self-employed,Urban,,,never smoked,1
+Female,24.0,1.0,0,Yes,children,Urban,,,never smoked,1
+Female,56.0,0.0,0,No,Govt_job,Urban,,,Unknown,1
+Female,9.0,1.0,1,No,,Urban,,,smokes,1
+Female,71.0,1.0,0,Yes,Self-employed,Urban,,150.0,formerly smoked,0
+Male,70.0,0.0,0,Yes,Private,,93.49224708790356,150.0,,1
+Male,21.0,1.0,0,Yes,children,Urban,,,Unknown,0
+Female,52.0,1.0,1,Yes,children,Rural,,,smokes,0
+Female,1.8,0.0,1,Yes,Private,Rural,,15.33852650280786,never smoked,1
+Male,32.0,0.0,0,No,children,Urban,,,never smoked,0
+Male,3.0,0.0,1,No,,Urban,0.0,,smokes,1
+Male,61.0,0.0,0,No,Govt_job,,210.2193774316659,,smokes,0
+Female,37.0,0.0,0,Yes,Govt_job,Urban,,42.99931330979126,never smoked,1
+Female,44.0,0.0,0,,Self-employed,Urban,125.9269456559166,20.8,Unknown,0
+Female,46.0,0.0,0,Yes,,Urban,82.41544511341847,37.8,smokes,0
+Male,58.0,0.0,1,,,Urban,113.080879443371,0.0,Unknown,1
+Female,32.0,0.0,0,No,,,,23.0,Unknown,0
+Female,2.0,1.0,0,Yes,Private,Rural,56.77,,,0
+Female,64.0,0.0,1,Yes,Private,Urban,,,Unknown,1
+Female,70.0,1.0,0,No,Private,Urban,900.0,,Unknown,1
+Female,52.0,1.0,1,,Private,Rural,233.29,48.9,Unknown,1
+Male,11.0,0.0,0,No,Private,Urban,87.51,24.4,never smoked,0
+,79.0,0.0,1,No,children,Urban,65.59,27.90518666753857,never smoked,0
+Male,38.0,1.0,1,Yes,Self-employed,Urban,0.0,,formerly smoked,0
+Male,31.0,0.0,0,No,Self-employed,Urban,85.63571789463444,,formerly smoked,1
+Male,37.0,0.0,1,,Private,Urban,91.72,,smokes,1
+Male,31.0,0.0,1,,Private,Urban,,0.0,Unknown,0
+Male,64.0,0.0,1,,Private,Rural,,,Unknown,0
+Male,42.0,0.0,1,Yes,children,Rural,123.15,,,0
+Male,73.0,1.0,0,Yes,Govt_job,,,36.5,,0
+Female,62.0,1.0,1,No,,Rural,,,smokes,0
+Male,3.0,1.0,1,Yes,,,900.0,,never smoked,1
+Male,70.0,0.0,0,Yes,Self-employed,Urban,,0.0,smokes,0
+Male,78.0,0.0,1,Yes,Govt_job,,,,Unknown,0
+Female,61.0,1.0,0,No,children,Urban,,62.02192773213294,never smoked,0
+Male,53.0,0.0,1,No,Private,,,30.3,Unknown,1
+Female,79.0,1.0,0,Yes,Private,Urban,93.89,150.0,smokes,0
+,18.0,1.0,0,Yes,Govt_job,Rural,900.0,,never smoked,1
+Female,80.0,1.0,0,Yes,Self-employed,Rural,,24.0,Unknown,0
+Female,46.0,0.0,0,No,Self-employed,Urban,99.81812375375408,,never smoked,0
+Female,61.0,0.0,0,No,Private,Rural,,,formerly smoked,1
