@@ -1,0 +1,429 @@
+/* =========================================
+   GLOBAL RESET
+========================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    height: 100%;
+}
+
+body {
+    margin: 0;
+    min-height: 100%;
+    padding: 24px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background:
+        linear-gradient(
+            135deg,
+            #eef3f8 0%,
+            #dfe8f2 100%
+        );
+
+    color: #17202a;
+
+    font-family:
+        Inter,
+        Arial,
+        Helvetica,
+        sans-serif;
+}
+
+
+/* =========================================
+   MAIN CHAT CONTAINER
+========================================= */
+
+.chat-container {
+    width: min(950px, 100%);
+    height: min(90vh, 850px);
+    min-height: 620px;
+
+    display: flex;
+    flex-direction: column;
+
+    overflow: hidden;
+
+    background: #ffffff;
+
+    border: 1px solid #d9e1e8;
+    border-radius: 20px;
+
+    box-shadow:
+        0 20px 60px rgba(20, 45, 70, 0.15);
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.chat-header {
+    padding: 24px 30px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #12395b,
+            #1d5a83
+        );
+
+    color: #ffffff;
+}
+
+.chat-header h1 {
+    margin: 0 0 8px;
+
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+}
+
+.chat-header p {
+    margin: 0;
+
+    font-size: 15px;
+    line-height: 1.5;
+
+    color: rgba(255, 255, 255, 0.85);
+}
+
+
+/* =========================================
+   MESSAGE AREA
+========================================= */
+
+.chat-messages {
+    flex: 1;
+
+    padding: 28px;
+
+    overflow-y: auto;
+
+    background: #f8fafc;
+
+    scroll-behavior: smooth;
+}
+
+
+/* Scrollbar */
+
+.chat-messages::-webkit-scrollbar {
+    width: 8px;
+}
+
+.chat-messages::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.chat-messages::-webkit-scrollbar-thumb {
+    background: #c5d0da;
+    border-radius: 10px;
+}
+
+
+/* =========================================
+   MESSAGE BUBBLES
+========================================= */
+
+.message {
+    width: fit-content;
+    max-width: 78%;
+
+    margin-bottom: 20px;
+    padding: 15px 18px;
+
+    border-radius: 16px;
+
+    font-size: 15px;
+    line-height: 1.6;
+
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+
+    animation: messageAppear 0.25s ease;
+}
+
+.message p {
+    margin: 0;
+}
+
+
+/* User message */
+
+.user-message {
+    margin-left: auto;
+
+    background:
+        linear-gradient(
+            135deg,
+            #174b73,
+            #1e638f
+        );
+
+    color: #ffffff;
+
+    border-bottom-right-radius: 5px;
+
+    box-shadow:
+        0 5px 15px rgba(23, 75, 115, 0.18);
+}
+
+
+/* Assistant message */
+
+.assistant-message {
+    margin-right: auto;
+
+    background: #ffffff;
+    color: #17202a;
+
+    border: 1px solid #dce4eb;
+    border-bottom-left-radius: 5px;
+
+    box-shadow:
+        0 5px 18px rgba(30, 50, 70, 0.07);
+}
+
+
+/* Error message */
+
+.error-message {
+    background: #fff1f1;
+    color: #8a1c1c;
+
+    border: 1px solid #f1c4c4;
+}
+
+
+/* =========================================
+   SOURCES
+========================================= */
+
+.sources {
+    margin-top: 15px;
+    padding-top: 13px;
+
+    border-top: 1px solid #d8e0e7;
+
+    font-size: 13px;
+}
+
+.sources strong {
+    display: block;
+
+    margin-bottom: 8px;
+
+    color: #173f60;
+}
+
+.source-item {
+    margin-top: 7px;
+    padding: 8px 10px;
+
+    background: #edf4f9;
+
+    border-left: 3px solid #1e638f;
+    border-radius: 6px;
+
+    color: #29485f;
+}
+
+
+/* =========================================
+   RESPONSE STATUS
+========================================= */
+
+.response-status {
+    display: inline-block;
+
+    margin-top: 14px;
+    padding: 5px 10px;
+
+    background: #e9f0f6;
+    color: #31546d;
+
+    border-radius: 20px;
+
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: capitalize;
+}
+
+
+/* =========================================
+   CHAT FORM
+========================================= */
+
+.chat-form {
+    display: flex;
+    align-items: flex-end;
+    gap: 12px;
+
+    padding: 18px 22px;
+
+    background: #ffffff;
+
+    border-top: 1px solid #dce3e9;
+}
+
+.chat-form textarea {
+    flex: 1;
+
+    min-height: 58px;
+    max-height: 150px;
+
+    padding: 15px 16px;
+
+    resize: vertical;
+
+    border: 1px solid #bcc9d3;
+    border-radius: 12px;
+
+    background: #f9fbfc;
+    color: #17202a;
+
+    font-family: inherit;
+    font-size: 15px;
+    line-height: 1.4;
+
+    outline: none;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        background 0.2s ease;
+}
+
+.chat-form textarea:focus {
+    background: #ffffff;
+
+    border-color: #1e638f;
+
+    box-shadow:
+        0 0 0 3px rgba(30, 99, 143, 0.13);
+}
+
+.chat-form textarea::placeholder {
+    color: #7a8995;
+}
+
+
+/* =========================================
+   SEND BUTTON
+========================================= */
+
+.chat-form button {
+    min-width: 110px;
+    height: 54px;
+
+    padding: 0 22px;
+
+    border: none;
+    border-radius: 12px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #174b73,
+            #1e638f
+        );
+
+    color: #ffffff;
+
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.15s ease,
+        box-shadow 0.15s ease,
+        opacity 0.15s ease;
+}
+
+.chat-form button:hover:not(:disabled) {
+    transform: translateY(-1px);
+
+    box-shadow:
+        0 8px 18px rgba(23, 75, 115, 0.22);
+}
+
+.chat-form button:active:not(:disabled) {
+    transform: translateY(0);
+}
+
+.chat-form button:disabled {
+    cursor: not-allowed;
+    opacity: 0.55;
+}
+
+
+/* =========================================
+   ANIMATION
+========================================= */
+
+@keyframes messageAppear {
+    from {
+        opacity: 0;
+        transform: translateY(7px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 700px) {
+    body {
+        padding: 0;
+        align-items: stretch;
+    }
+
+    .chat-container {
+        width: 100%;
+        height: 100vh;
+        min-height: 100vh;
+
+        border: none;
+        border-radius: 0;
+    }
+
+    .chat-header {
+        padding: 20px;
+    }
+
+    .chat-header h1 {
+        font-size: 23px;
+    }
+
+    .chat-messages {
+        padding: 18px;
+    }
+
+    .message {
+        max-width: 90%;
+    }
+
+    .chat-form {
+        padding: 13px;
+    }
+
+    .chat-form button {
+        min-width: 82px;
+        padding: 0 14px;
+    }
+}

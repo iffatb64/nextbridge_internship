@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>PECA Legal Assistant</title>
+
+    <link
+        rel="stylesheet"
+        href="/static/styles.css?v=1"
+    >
+</head>
+
+<body>
+    <main class="chat-container">
+
+        <header class="chat-header">
+            <h1>PECA Legal Assistant</h1>
+
+            <p>
+                Ask questions about the Prevention of
+                Electronic Crimes Act, 2016.
+            </p>
+        </header>
+
+        <section
+            id="chatMessages"
+            class="chat-messages"
+        >
+            <div class="message assistant-message">
+                <p>
+                    Hello. I can answer questions using
+                    the PECA statutory text.
+                </p>
+            </div>
+        </section>
+
+        <form
+            id="chatForm"
+            class="chat-form"
+        >
+            <textarea
+                id="questionInput"
+                placeholder="Ask a question about PECA..."
+                minlength="3"
+                maxlength="1000"
+                required
+            ></textarea>
+
+            <button
+                id="sendButton"
+                type="submit"
+            >
+                Send
+            </button>
+        </form>
+
+    </main>
+
+    <script src="/static/app.js?v=1"></script>
+</body>
+</html>

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>PDF Knowledge Assistant</title>
+
+    <link
+        rel="stylesheet"
+        href="/static/styles.css?v=6"
+    >
+</head>
+
+<body>
+    <main class="chat-app">
+
+        <header class="chat-header">
+            <div class="assistant-avatar">
+                P
+            </div>
+
+            <div class="header-text">
+                <h1>PDF Knowledge Assistant</h1>
+
+                
+            </div>
+
+            <div class="online-status" id="onlineStatus">
+                <span></span>
+                Online
+            </div>
+        </header>
+        <section class="document-toolbar">
+                <input
+                    id="pdfInput"
+                    type="file"
+                    accept=".pdf,application/pdf"
+                    multiple
+                    hidden
+                >
+
+                <button
+                    id="uploadButton"
+                    class="upload-button"
+                    type="button"
+                >
+                    Upload PDF
+                </button>
+
+                <div
+                    id="documentStatus"
+                    class="document-status"
+                >
+                    No PDF selected
+                </div>
+        </section>
+
+        <section
+            id="chatMessages"
+            class="chat-messages"
+            aria-live="polite"
+        >
+            <div class="message-row assistant-row">
+                <div class="message-avatar">
+                    P
+                </div>
+
+                <div class="message assistant-message">
+                    <p>
+                        Upload a PDF and ask questions based on the information contained in that document.
+                    </p>
+
+                    <small>
+                        Answers are generated only from the selected PDF.
+                    </small>
+                </div>
+            </div>
+        </section>
+
+        <form
+            id="chatForm"
+            class="chat-form"
+            autocomplete="off"
+        >
+            <div class="input-container">
+                <textarea
+                    id="questionInput"
+                    name="question"
+                    placeholder="Upload a PDF before asking questions..."
+                    minlength="3"
+                    maxlength="1000"
+                    rows="1"
+                    required
+                    disabled
+                ></textarea>
+
+                <button
+                    id="sendButton"
+                    type="submit"
+                    aria-label="Send message"
+                >
+                    <svg
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                    >
+                        <path
+                            d="M3.4 20.4 21 12 3.4 3.6 3 10l12 2-12 2 .4 6.4Z"
+                        />
+                    </svg>
+                </button>
+            </div>
+
+            <p class="form-note" id="formNote">
+                Press Enter to send · Shift + Enter for a new line
+            </p>
+        </form>
+
+    </main>
+
+    <script src="/static/app.js?v=10"></script>
+</body>
+</html>
