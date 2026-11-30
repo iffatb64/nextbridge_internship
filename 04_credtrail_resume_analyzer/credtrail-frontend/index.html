@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <meta
+      name="description"
+      content="AI-powered resume and job description analyzer"
+    />
+    <title>CredTrail AI — Resume Analyzer</title>
+  </head>
+
+  <body>
+    <header class="navbar">
+      <a class="brand" href="/">CredTrail AI</a>
+
+      <div id="backend-status" class="status status-checking">
+        Checking backend...
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <p class="eyebrow">AI Resume Analyzer</p>
+        <h1>Measure how well your resume matches a job</h1>
+        <p>
+          Upload a PDF or DOCX resume and paste the target job
+          description to receive structured analysis.
+        </p>
+      </section>
+
+      <section class="panel">
+        <form id="analysis-form">
+          <div class="form-grid">
+            <div class="field">
+              <label for="resume-file">Resume file</label>
+
+              <label class="file-picker" for="resume-file">
+                <span>Select a PDF or DOCX resume</span>
+                <strong>Browse file</strong>
+              </label>
+
+              <input
+                id="resume-file"
+                name="resume_file"
+                type="file"
+                accept=".pdf,.docx"
+                required
+              />
+
+              <p id="selected-file" class="field-help">
+                No file selected
+              </p>
+            </div>
+
+            <div class="field">
+              <div class="label-row">
+                <label for="job-description">Job description</label>
+                <span id="character-count">0 characters</span>
+              </div>
+
+              <textarea
+                id="job-description"
+                name="job_description"
+                rows="12"
+                minlength="30"
+                placeholder="Paste the complete job description here..."
+                required
+              ></textarea>
+            </div>
+          </div>
+
+          <button id="analyze-button" class="primary-button" type="submit">
+            Analyze resume
+          </button>
+        </form>
+
+        <div id="loading" class="loading" hidden>
+          <div class="spinner"></div>
+          <div>
+            <strong>Analyzing resume...</strong>
+            <p>
+              Local Ollama processing can take several minutes.
+            </p>
+          </div>
+        </div>
+
+        <div id="error-message" class="error-message" hidden></div>
+      </section>
+
+      <section id="results" class="results" hidden>
+        <div class="results-grid">
+          <article class="result-card resume-preview-card">
+            <div class="panel-header">
+              <p class="eyebrow">Resume Preview</p>
+              <h2>Current Version</h2>
+            </div>
+            <div id="resume-details" class="resume-details"></div>
+          </article>
+
+          <article class="result-card feedback-panel">
+            <div class="panel-header">
+              <p class="eyebrow">ANALYSIS & FEEDBACK</p>
+              <h2>Overall Match Score</h2>
+            </div>
+
+            <div class="score-ring-wrapper">
+              <div
+                id="feedback-overall-score"
+                class="score-ring"
+                role="img"
+                aria-label="Overall Match Score"
+              ></div>
+            </div>
+            <div class="feedback-section">
+              <h3>Strengths</h3>
+              <div id="feedback-strengths" class="feedback-list"></div>
+            </div>
+
+            <div class="feedback-section">
+              <h3>Improvements</h3>
+              <div id="feedback-improvements" class="feedback-list"></div>
+            </div>
+
+            <div class="feedback-section">
+              <h3>Keyword gaps</h3>
+              <div id="feedback-keyword-gaps" class="feedback-list"></div>
+            </div>
+
+            <details class="matching-details">
+              <summary>View detailed requirement matching</summary>
+              <div class="details-grid">
+                <article class="detail-card">
+                  <h3 class="matched-title">Matched</h3>
+                  <div id="matched-requirements"></div>
+                </article>
+                <article class="detail-card">
+                  <h3 class="partial-title">Partially matched</h3>
+                  <div id="partial-requirements"></div>
+                </article>
+                <article class="detail-card">
+                  <h3 class="missing-title">Missing</h3>
+                  <div id="missing-requirements"></div>
+                </article>
+              </div>
+            </details>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      CredTrail AI · Evidence-based resume analysis
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
