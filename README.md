@@ -35,3 +35,19 @@ python 02_data_science_ml/stroke_prediction/stroke_prediction.py
 
 The RAG chatbots and CredTrail have their own instructions in their folders.
 Secrets are never committed: copy `.env.example` to `.env` and fill in the values.
+
+## Work timeline
+
+Dates are when the files were last saved while the work was done.
+
+| Project | Worked on |
+|---|---|
+| `01_python_foundations/tic_tac_toe` | 6 – 24 Jul 2026 |
+| `01_python_foundations/binary_search`, `sudoku_solver` | 7 Jul 2026 |
+| `01_python_foundations/subscription_billing` | 10 Jul 2026 |
+| `02_data_science_ml/student_performance_eda` | from 15 Jul 2026 |
+| `02_data_science_ml/cgpa_regression` | from 16 Jul 2026 |
+| `02_data_science_ml/stroke_prediction` | 17 – 20 Jul 2026 |
+| `03_rag_chatbots/single_pdf_rag` | 27 – 29 Jul 2026 |
+| `03_rag_chatbots/multi_pdf_rag` | 27 – 31 Jul 2026 |
+| `04_credtrail_resume_analyzer` | 4 Aug – 11 Sep 2026 (see commit history) |
