@@ -12,6 +12,7 @@ Source code of the projects completed during a six-week AI internship at Nextbri
 | `02_data_science_ml/student_performance_eda` | 2 | Exploratory analysis of a student performance dataset |
 | `02_data_science_ml/cgpa_regression` | 2 | Linear regression predicting package from CGPA |
 | `02_data_science_ml/stroke_prediction` | 2–3 | Data cleaning, EDA and classification of stroke cases |
+| `02_data_science_ml/sentiment_analysis` | 3 | Sentiment analysis of Reddit comments: TF-IDF + Logistic Regression baseline and fine-tuned BERT (notebook) |
 | `03_rag_chatbots/single_pdf_rag` | 4 | RAG chatbot over one legal PDF (Google Gemini) |
 | `03_rag_chatbots/multi_pdf_rag` | 4 | RAG chatbot over several uploaded PDFs (local Ollama models) |
 | `04_credtrail_resume_analyzer` | 5–6 | CredTrail: AI resume analysis and job matching (FastAPI, Ollama, Vite) |
@@ -33,7 +34,9 @@ python 02_data_science_ml/cgpa_regression/linear_regression.py
 python 02_data_science_ml/stroke_prediction/stroke_prediction.py
 ```
 
-The RAG chatbots and CredTrail have their own instructions in their folders.
+The Week 3 sentiment analysis is a Jupyter notebook (Google Colab, GPU recommended); the RAG chatbots,
+the sentiment analysis and CredTrail have their own instructions in their folders. The sentiment
+dataset is third-party data under CC BY-NC-SA 4.0; see its folder README for the source and licence.
 Secrets are never committed: copy `.env.example` to `.env` and fill in the values.
 
 ## Work timeline
@@ -48,6 +51,7 @@ Dates are when the files were last saved while the work was done.
 | `02_data_science_ml/student_performance_eda` | from 15 Jul 2026 |
 | `02_data_science_ml/cgpa_regression` | from 16 Jul 2026 |
 | `02_data_science_ml/stroke_prediction` | 17 – 20 Jul 2026 |
+| `02_data_science_ml/sentiment_analysis` | 20 – 24 Jul 2026 (Week 3, per the weekly log; original file dates were not preserved, added to the repository on 2 Dec 2026) |
 | `03_rag_chatbots/single_pdf_rag` | 27 – 29 Jul 2026 |
 | `03_rag_chatbots/multi_pdf_rag` | 27 – 31 Jul 2026 |
 | `04_credtrail_resume_analyzer` | 4 Aug – 11 Sep 2026 (see commit history) |
